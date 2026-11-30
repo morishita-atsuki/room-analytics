@@ -2,14 +2,14 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-11-30 01:38 JST",
+    "generated_at": "2026-11-30 14:30 JST",
     "snapshots": 1
   },
   "summary": {
     "posts": 1385,
     "users": 1088,
     "items": 9,
-    "likes": 20831,
+    "likes": 20830,
     "comments": 350,
     "recollects": 103
   },
@@ -94,7 +94,7 @@
       "post_id": "1700383697351124",
       "created_at": "2026-06-27 16:40:26",
       "username": "room_8ded1f8dd5",
-      "fullname": "アポロさん家",
+      "fullname": "nagi",
       "user_rank": 1,
       "item_id": "P003",
       "item_name": "ビアス",
@@ -151,7 +151,7 @@
       "post_id": "1700385612243309",
       "created_at": "2026-07-14 04:40:28",
       "username": "niwatreena",
-      "fullname": "にわとりーな@皆様に感謝",
+      "fullname": "にわとりーな@5日までお休み",
       "user_rank": 4,
       "item_id": "P007",
       "item_name": "ハーブラピール",
@@ -227,7 +227,7 @@
       "post_id": "1700373554993340",
       "created_at": "2026-04-05 15:38:02",
       "username": "room_8ded1f8dd5",
-      "fullname": "アポロさん家",
+      "fullname": "nagi",
       "user_rank": 1,
       "item_id": "P008",
       "item_name": "ビタスポットセラム",
@@ -273,7 +273,7 @@
       "post_url": "https://room.rakuten.co.jp/room_b8afb70fec/1700386930246156",
       "price": 2980,
       "from_service": "room",
-      "likes": 233,
+      "likes": 232,
       "comments": 0,
       "recollects": 0,
       "detail_views": 0,
@@ -284,7 +284,7 @@
       "post_id": "1700371934085185",
       "created_at": "2026-03-22 19:53:14",
       "username": "room_8ded1f8dd5",
-      "fullname": "アポロさん家",
+      "fullname": "nagi",
       "user_rank": 1,
       "item_id": "P007",
       "item_name": "ハーブラピール",
@@ -664,7 +664,7 @@
       "post_id": "1700373554282199",
       "created_at": "2026-04-05 15:31:24",
       "username": "room_8ded1f8dd5",
-      "fullname": "アポロさん家",
+      "fullname": "nagi",
       "user_rank": 1,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
@@ -892,7 +892,7 @@
       "post_id": "1700371933871248",
       "created_at": "2026-03-22 19:51:38",
       "username": "room_8ded1f8dd5",
-      "fullname": "アポロさん家",
+      "fullname": "nagi",
       "user_rank": 1,
       "item_id": "P007",
       "item_name": "ハーブラピール",
@@ -1140,7 +1140,7 @@
       "created_at": "2025-12-01 08:04:57",
       "username": "room_8e1830b016",
       "fullname": "あまちゃん🍀 暮らしの神アイテム🌸",
-      "user_rank": 1,
+      "user_rank": 2,
       "item_id": "P007",
       "item_name": "ハーブラピール",
       "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
@@ -4331,7 +4331,7 @@
       "post_id": "1700381075726155",
       "created_at": "2026-06-06 14:05:28",
       "username": "room_8089671927",
-      "fullname": "💎アロハ🕊️ゆる身体に優しい🔥温活",
+      "fullname": "💎アロハ🕊️11/28ありがと🔥活",
       "user_rank": 4,
       "item_id": "P003",
       "item_name": "ビアス",
@@ -18828,7 +18828,7 @@
       "post_id": "1700381022943185",
       "created_at": "2026-06-06 04:37:03",
       "username": "niwatreena",
-      "fullname": "にわとりーな@皆様に感謝",
+      "fullname": "にわとりーな@5日までお休み",
       "user_rank": 4,
       "item_id": "P003",
       "item_name": "ビアス",
@@ -20767,7 +20767,7 @@
       "created_at": "2025-10-08 12:45:40",
       "username": "room_f94e1a6020",
       "fullname": "コトログ｜ガジェットと子育て",
-      "user_rank": 2,
+      "user_rank": 3,
       "item_id": "P006",
       "item_name": "レチノソームショット",
       "item_url": "https://item.rakuten.co.jp/aokinomori/retinol/",
@@ -26362,13 +26362,13 @@
       "item_name": "ビアス",
       "item_short": "ビアス",
       "posts": 134,
-      "likes": 2740,
+      "likes": 2739,
       "comments": 52,
       "recollects": 11,
       "latest": "2026-11-04 20:40:44",
       "likes_per_post": 20.4,
       "recollect_rate": 0.08,
-      "influence": 2773
+      "influence": 2772
     },
     {
       "item_id": "P004",
@@ -26452,7 +26452,7 @@
   "users": [
     {
       "username": "room_8ded1f8dd5",
-      "fullname": "アポロさん家",
+      "fullname": "nagi",
       "posts": 5,
       "total_likes": 1119,
       "rank": 1
@@ -26487,7 +26487,7 @@
     },
     {
       "username": "niwatreena",
-      "fullname": "にわとりーな@皆様に感謝",
+      "fullname": "にわとりーな@5日までお休み",
       "posts": 3,
       "total_likes": 382,
       "rank": 4
@@ -26517,7 +26517,7 @@
       "username": "room_b8afb70fec",
       "fullname": "ちーのん",
       "posts": 2,
-      "total_likes": 330,
+      "total_likes": 329,
       "rank": 4
     },
     {
@@ -26826,7 +26826,7 @@
       "fullname": "あまちゃん🍀 暮らしの神アイテム🌸",
       "posts": 1,
       "total_likes": 87,
-      "rank": 1
+      "rank": 2
     },
     {
       "username": "room_fa1275f03c",
@@ -28360,7 +28360,7 @@
     {
       "day": "2026-07-25",
       "n": 17,
-      "likes": 364
+      "likes": 363
     },
     {
       "day": "2026-07-26",
@@ -28921,8 +28921,8 @@
       "post_url": "https://room.rakuten.co.jp/room_b8afb70fec/1700386930246156",
       "item_name": "ビアス",
       "item_short": "ビアス",
-      "first_likes": 223,
-      "last_likes": 233,
+      "first_likes": 222,
+      "last_likes": 232,
       "delta": 10
     },
     {
@@ -29001,7 +29001,7 @@
       "item_id": "P002",
       "total": 238,
       "recent": 0,
-      "prior": 1,
+      "prior": 0,
       "recent_likes": 0,
       "item_short": "ホワイトプラス"
     },
@@ -29066,7 +29066,7 @@
       "i": "ホワイトプラス"
     },
     {
-      "l": 2740,
+      "l": 2739,
       "r": 11,
       "i": "ビアス"
     },
