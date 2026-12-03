@@ -2,14 +2,14 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-03 09:35 JST",
+    "generated_at": "2026-12-04 02:41 JST",
     "snapshots": 1
   },
   "summary": {
-    "posts": 1383,
-    "users": 1087,
+    "posts": 1380,
+    "users": 1084,
     "items": 9,
-    "likes": 20833,
+    "likes": 20816,
     "comments": 351,
     "recollects": 104
   },
@@ -83,7 +83,7 @@
       "post_url": "https://room.rakuten.co.jp/select_box/1700386511347354",
       "price": 2980,
       "from_service": "room",
-      "likes": 408,
+      "likes": 407,
       "comments": 10,
       "recollects": 1,
       "detail_views": 0,
@@ -102,7 +102,7 @@
       "post_url": "https://room.rakuten.co.jp/room_8ded1f8dd5/1700383697351124",
       "price": 2980,
       "from_service": "room",
-      "likes": 392,
+      "likes": 391,
       "comments": 10,
       "recollects": 0,
       "detail_views": 0,
@@ -2295,25 +2295,6 @@
       "item_short": "ビアス"
     },
     {
-      "post_id": "1700386763639355",
-      "created_at": "2026-07-24 11:02:03",
-      "username": "room_6c3163a100",
-      "fullname": "みったん✨美容とからだにいいもの🌿",
-      "user_rank": 4,
-      "item_id": "P009",
-      "item_name": "MYC ジェルバームクレンジング",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/myc-clean/",
-      "post_url": "https://room.rakuten.co.jp/room_6c3163a100/1700386763639355",
-      "price": 3960,
-      "from_service": "room",
-      "likes": 39,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ジェルバームクレンジング"
-    },
-    {
       "post_id": "1700357564329985",
       "created_at": "2025-12-08 00:26:13",
       "username": "room_7ab0b0e3e6",
@@ -2369,6 +2350,25 @@
       "detail_views": 0,
       "influence_points": 0,
       "item_short": "ハーブラピール"
+    },
+    {
+      "post_id": "1700386763639355",
+      "created_at": "2026-07-24 11:02:03",
+      "username": "room_6c3163a100",
+      "fullname": "みったん✨美容とからだにいいもの🌿",
+      "user_rank": 4,
+      "item_id": "P009",
+      "item_name": "MYC ジェルバームクレンジング",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/myc-clean/",
+      "post_url": "https://room.rakuten.co.jp/room_6c3163a100/1700386763639355",
+      "price": 3960,
+      "from_service": "room",
+      "likes": 38,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ジェルバームクレンジング"
     },
     {
       "post_id": "1700360402209231",
@@ -3153,7 +3153,7 @@
       "post_id": "1700390195913233",
       "created_at": "2026-08-24 16:42:24",
       "username": "room_102f7fd364",
-      "fullname": "NaKiSe_2児ママ🌸訪問感謝です",
+      "fullname": "NaKiSe_2児ママ🌸毎日更新🆙",
       "user_rank": 4,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
@@ -3571,7 +3571,7 @@
       "post_id": "1700394065726427",
       "created_at": "2026-09-22 12:58:03",
       "username": "room_f1824dad7a",
-      "fullname": "半額情報✨🐶🏠✨🛒いいね上限中",
+      "fullname": "1000円✨🐶🏠✨🛒ちわわちゃん",
       "user_rank": 4,
       "item_id": "P008",
       "item_name": "ビタスポットセラム",
@@ -3800,7 +3800,7 @@
       "created_at": "2025-09-05 09:40:48",
       "username": "airplant",
       "fullname": "ドドド🐰お休みしてたけど復活しようかな",
-      "user_rank": 2,
+      "user_rank": 3,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
       "item_url": "https://item.rakuten.co.jp/aokinomori/mycwhite/",
@@ -3951,7 +3951,7 @@
       "post_id": "1700394238060180",
       "created_at": "2026-09-23 19:39:39",
       "username": "room_102f7fd364",
-      "fullname": "NaKiSe_2児ママ🌸訪問感謝です",
+      "fullname": "NaKiSe_2児ママ🌸毎日更新🆙",
       "user_rank": 4,
       "item_id": "P003",
       "item_name": "ビアス",
@@ -4331,7 +4331,7 @@
       "post_id": "1700381075726155",
       "created_at": "2026-06-06 14:05:28",
       "username": "room_8089671927",
-      "fullname": "💎アロハ🕊️ゆる身体に優しい🔥温活",
+      "fullname": "💎アロハ🕊️🔥スパセコレ作成中〜",
       "user_rank": 4,
       "item_id": "P003",
       "item_name": "ビアス",
@@ -4426,7 +4426,7 @@
       "post_id": "1700381637930399",
       "created_at": "2026-06-10 12:27:56",
       "username": "room_muutaro",
-      "fullname": "MuuTaro＊",
+      "fullname": "むーたろ｜育児グッズと高見えママコーデ",
       "user_rank": 3,
       "item_id": "P008",
       "item_name": "ビタスポットセラム",
@@ -5662,7 +5662,7 @@
       "created_at": "2026-07-21 16:00:11",
       "username": "paranbird",
       "fullname": "paran",
-      "user_rank": 1,
+      "user_rank": 3,
       "item_id": "P003",
       "item_name": "ビアス",
       "item_url": "https://item.rakuten.co.jp/aokinomori/bius/",
@@ -6859,7 +6859,7 @@
       "created_at": "2026-07-19 23:39:36",
       "username": "room_90d25e4256",
       "fullname": "みみ",
-      "user_rank": 2,
+      "user_rank": 3,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
       "item_url": "https://item.rakuten.co.jp/aokinomori/mycwhite/",
@@ -6916,7 +6916,7 @@
       "created_at": "2026-02-21 08:05:19",
       "username": "room_8d9ef95560",
       "fullname": "おすし",
-      "user_rank": 2,
+      "user_rank": 3,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
       "item_url": "https://item.rakuten.co.jp/aokinomori/mycwhite/",
@@ -6959,25 +6959,6 @@
       "item_name": "ビアス",
       "item_url": "https://item.rakuten.co.jp/aokinomori/bius/",
       "post_url": "https://room.rakuten.co.jp/room_5cfda862f1/1700395169662248",
-      "price": 2980,
-      "from_service": "room",
-      "likes": 7,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ビアス"
-    },
-    {
-      "post_id": "1700398546908217",
-      "created_at": "2026-10-27 07:18:43",
-      "username": "room_hiimaru",
-      "fullname": "ひーまる🌿整う暮らしと成分美容",
-      "user_rank": 4,
-      "item_id": "P003",
-      "item_name": "ビアス",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/bius/",
-      "post_url": "https://room.rakuten.co.jp/room_hiimaru/1700398546908217",
       "price": 2980,
       "from_service": "room",
       "likes": 7,
@@ -9347,7 +9328,7 @@
       "post_id": "1700394226734128",
       "created_at": "2026-09-23 18:08:52",
       "username": "room_7c969794a8",
-      "fullname": "へるめっと/暮らしのめんどくさいを減らす",
+      "fullname": "へるめっと/暮らしをちょっと豊かに",
       "user_rank": 4,
       "item_id": "P006",
       "item_name": "レチノソームショット",
@@ -10693,25 +10674,6 @@
       "item_short": "グルタスキントナー"
     },
     {
-      "post_id": "1700383056666219",
-      "created_at": "2026-06-22 09:04:41",
-      "username": "piyoko43",
-      "fullname": "7hm7_haus‪🦊⸒♡",
-      "user_rank": 5,
-      "item_id": "P004",
-      "item_name": "グルタスキントナー",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/glutathione/",
-      "post_url": "https://room.rakuten.co.jp/piyoko43/1700383056666219",
-      "price": 3300,
-      "from_service": "room",
-      "likes": 4,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "グルタスキントナー"
-    },
-    {
       "post_id": "1700374912271175",
       "created_at": "2026-04-16 19:57:33",
       "username": "room_83acd8bae1",
@@ -11286,7 +11248,7 @@
       "created_at": "2026-02-22 22:04:18",
       "username": "room_8d9ef95560",
       "fullname": "おすし",
-      "user_rank": 2,
+      "user_rank": 3,
       "item_id": "P006",
       "item_name": "レチノソームショット",
       "item_url": "https://item.rakuten.co.jp/aokinomori/retinol/",
@@ -13471,7 +13433,7 @@
       "created_at": "2025-09-26 18:02:13",
       "username": "room_50ed16b6e4",
       "fullname": "NanA",
-      "user_rank": 1,
+      "user_rank": 2,
       "item_id": "P006",
       "item_name": "レチノソームショット",
       "item_url": "https://item.rakuten.co.jp/aokinomori/retinol/",
@@ -13742,25 +13704,6 @@
       "item_name": "ビタスポットセラム",
       "item_url": "https://item.rakuten.co.jp/aokinomori/myc-skinity-serum/",
       "post_url": "https://room.rakuten.co.jp/room_ffaa6d2c6c/1700393713871360",
-      "price": 3990,
-      "from_service": "room",
-      "likes": 3,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ビタスポットセラム"
-    },
-    {
-      "post_id": "1700392410221278",
-      "created_at": "2026-09-09 20:08:47",
-      "username": "room_basa5184",
-      "fullname": "basa👒ﾌｫﾛﾜｰから経由購入します",
-      "user_rank": 4,
-      "item_id": "P008",
-      "item_name": "ビタスポットセラム",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/myc-skinity-serum/",
-      "post_url": "https://room.rakuten.co.jp/room_basa5184/1700392410221278",
       "price": 3990,
       "from_service": "room",
       "likes": 3,
@@ -19228,7 +19171,7 @@
       "created_at": "2026-03-25 10:34:46",
       "username": "room_e0b0f47751",
       "fullname": "Su-mama",
-      "user_rank": 2,
+      "user_rank": 3,
       "item_id": "P004",
       "item_name": "グルタスキントナー",
       "item_url": "https://item.rakuten.co.jp/aokinomori/glutathione/",
@@ -26323,27 +26266,27 @@
       "item_id": "P003",
       "item_name": "ビアス",
       "item_short": "ビアス",
-      "posts": 134,
-      "likes": 2737,
+      "posts": 133,
+      "likes": 2728,
       "comments": 52,
       "recollects": 11,
       "latest": "2026-11-04 20:40:44",
-      "likes_per_post": 20.4,
+      "likes_per_post": 20.5,
       "recollect_rate": 0.08,
-      "influence": 2770
+      "influence": 2761
     },
     {
       "item_id": "P004",
       "item_name": "グルタスキントナー",
       "item_short": "グルタスキントナー",
-      "posts": 79,
-      "likes": 1364,
+      "posts": 78,
+      "likes": 1360,
       "comments": 54,
       "recollects": 5,
       "latest": "2026-10-22 15:23:21",
-      "likes_per_post": 17.3,
+      "likes_per_post": 17.4,
       "recollect_rate": 0.06,
-      "influence": 1379
+      "influence": 1375
     },
     {
       "item_id": "P005",
@@ -26388,27 +26331,27 @@
       "item_id": "P008",
       "item_name": "ビタスポットセラム",
       "item_short": "ビタスポットセラム",
-      "posts": 116,
-      "likes": 1309,
+      "posts": 115,
+      "likes": 1306,
       "comments": 15,
       "recollects": 5,
       "latest": "2026-10-05 23:24:44",
-      "likes_per_post": 11.3,
+      "likes_per_post": 11.4,
       "recollect_rate": 0.04,
-      "influence": 1324
+      "influence": 1321
     },
     {
       "item_id": "P009",
       "item_name": "MYC ジェルバームクレンジング",
       "item_short": "ジェルバームクレンジング",
       "posts": 24,
-      "likes": 793,
+      "likes": 792,
       "comments": 2,
       "recollects": 3,
       "latest": "2026-10-23 23:07:42",
       "likes_per_post": 33.0,
       "recollect_rate": 0.12,
-      "influence": 802
+      "influence": 801
     }
   ],
   "users": [
@@ -26416,7 +26359,7 @@
       "username": "room_8ded1f8dd5",
       "fullname": "nagi",
       "posts": 5,
-      "total_likes": 1119,
+      "total_likes": 1118,
       "rank": 1
     },
     {
@@ -26444,7 +26387,7 @@
       "username": "select_box",
       "fullname": "しずく🫧40代肌育中🫧物欲＆食欲旺盛",
       "posts": 1,
-      "total_likes": 408,
+      "total_likes": 407,
       "rank": 4
     },
     {
@@ -26651,18 +26594,18 @@
       "rank": 3
     },
     {
-      "username": "room_6c3163a100",
-      "fullname": "みったん✨美容とからだにいいもの🌿",
-      "posts": 3,
-      "total_likes": 137,
-      "rank": 4
-    },
-    {
       "username": "room_happyday2525",
       "fullname": "hana＠スイーツ大好きROOM",
       "posts": 1,
       "total_likes": 137,
       "rank": 3
+    },
+    {
+      "username": "room_6c3163a100",
+      "fullname": "みったん✨美容とからだにいいもの🌿",
+      "posts": 3,
+      "total_likes": 136,
+      "rank": 4
     },
     {
       "username": "haru631224",
@@ -27092,18 +27035,18 @@
       "rank": 3
     },
     {
-      "username": "misaroom_0264595a8d",
-      "fullname": "みさ",
-      "posts": 1,
-      "total_likes": 44,
-      "rank": 3
-    },
-    {
       "username": "room_93696398bd",
       "fullname": "Kozu♡いつも感謝☺️🌷",
       "posts": 2,
       "total_likes": 44,
       "rank": 4
+    },
+    {
+      "username": "misaroom_0264595a8d",
+      "fullname": "みさ",
+      "posts": 1,
+      "total_likes": 44,
+      "rank": 3
     },
     {
       "username": "room_emerald_m",
@@ -28176,8 +28119,8 @@
     },
     {
       "day": "2026-06-22",
-      "n": 18,
-      "likes": 299
+      "n": 17,
+      "likes": 295
     },
     {
       "day": "2026-06-23",
@@ -28202,7 +28145,7 @@
     {
       "day": "2026-06-27",
       "n": 3,
-      "likes": 400
+      "likes": 399
     },
     {
       "day": "2026-06-28",
@@ -28302,7 +28245,7 @@
     {
       "day": "2026-07-22",
       "n": 16,
-      "likes": 493
+      "likes": 492
     },
     {
       "day": "2026-07-23",
@@ -28312,7 +28255,7 @@
     {
       "day": "2026-07-24",
       "n": 13,
-      "likes": 81
+      "likes": 80
     },
     {
       "day": "2026-07-25",
@@ -28511,8 +28454,8 @@
     },
     {
       "day": "2026-09-09",
-      "n": 10,
-      "likes": 33
+      "n": 9,
+      "likes": 30
     },
     {
       "day": "2026-09-10",
@@ -28701,8 +28644,8 @@
     },
     {
       "day": "2026-10-27",
-      "n": 2,
-      "likes": 11
+      "n": 1,
+      "likes": 4
     },
     {
       "day": "2026-11-01",
@@ -28788,8 +28731,8 @@
       "post_url": "https://room.rakuten.co.jp/select_box/1700386511347354",
       "item_name": "ビアス",
       "item_short": "ビアス",
-      "first_likes": 398,
-      "last_likes": 408,
+      "first_likes": 397,
+      "last_likes": 407,
       "delta": 10
     },
     {
@@ -28797,8 +28740,8 @@
       "post_url": "https://room.rakuten.co.jp/room_8ded1f8dd5/1700383697351124",
       "item_name": "ビアス",
       "item_short": "ビアス",
-      "first_likes": 382,
-      "last_likes": 392,
+      "first_likes": 381,
+      "last_likes": 391,
       "delta": 10
     },
     {
@@ -28964,7 +28907,7 @@
     },
     {
       "item_id": "P003",
-      "total": 134,
+      "total": 133,
       "recent": 0,
       "prior": 0,
       "recent_likes": 0,
@@ -28972,7 +28915,7 @@
     },
     {
       "item_id": "P004",
-      "total": 79,
+      "total": 78,
       "recent": 0,
       "prior": 0,
       "recent_likes": 0,
@@ -28996,7 +28939,7 @@
     },
     {
       "item_id": "P008",
-      "total": 116,
+      "total": 115,
       "recent": 0,
       "prior": 0,
       "recent_likes": 0,
@@ -29023,12 +28966,12 @@
       "i": "ホワイトプラス"
     },
     {
-      "l": 2737,
+      "l": 2728,
       "r": 11,
       "i": "ビアス"
     },
     {
-      "l": 1364,
+      "l": 1360,
       "r": 5,
       "i": "グルタスキントナー"
     },
@@ -29048,12 +28991,12 @@
       "i": "ハーブラピール"
     },
     {
-      "l": 1309,
+      "l": 1306,
       "r": 5,
       "i": "ビタスポットセラム"
     },
     {
-      "l": 793,
+      "l": 792,
       "r": 3,
       "i": "ジェルバームクレンジング"
     }
