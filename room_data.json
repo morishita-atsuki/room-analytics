@@ -2,14 +2,14 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-13 20:02 JST",
+    "generated_at": "2026-12-14 14:59 JST",
     "snapshots": 1
   },
   "summary": {
-    "posts": 1378,
-    "users": 1085,
+    "posts": 1377,
+    "users": 1084,
     "items": 9,
-    "likes": 20791,
+    "likes": 20772,
     "comments": 347,
     "recollects": 102
   },
@@ -1899,7 +1899,7 @@
       "post_id": "1700353885885134",
       "created_at": "2025-11-23 01:16:51",
       "username": "room_chaco355",
-      "fullname": "chaco355🐶買いまわり中",
+      "fullname": "chaco355🐶福袋チェック",
       "user_rank": 4,
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
@@ -3585,25 +3585,6 @@
       "detail_views": 0,
       "influence_points": 0,
       "item_short": "レチノソームショット"
-    },
-    {
-      "post_id": "1700394065726427",
-      "created_at": "2026-09-22 12:58:03",
-      "username": "room_f1824dad7a",
-      "fullname": "ちわわちゃん🐶🏠🐱🐰🐹🦜🐠",
-      "user_rank": 4,
-      "item_id": "P008",
-      "item_name": "ビタスポットセラム",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/myc-skinity-serum/",
-      "post_url": "https://room.rakuten.co.jp/room_f1824dad7a/1700394065726427",
-      "price": 3990,
-      "from_service": "room",
-      "likes": 19,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ビタスポットセラム"
     },
     {
       "post_id": "1700396127394111",
@@ -16830,25 +16811,6 @@
       "item_short": "ジェルバームクレンジング"
     },
     {
-      "post_id": "1700353963096395",
-      "created_at": "2025-11-23 11:32:10",
-      "username": "room_f5b9adc3d2",
-      "fullname": "あすか",
-      "user_rank": 1,
-      "item_id": "P001",
-      "item_name": "ハーバニエンス ハーブガーデンセット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/room_f5b9adc3d2/1700353963096395",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 1,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーバニエンス"
-    },
-    {
       "post_id": "1700353962945413",
       "created_at": "2025-11-23 11:31:35",
       "username": "room_33cb9cc22f",
@@ -16863,6 +16825,25 @@
       "likes": 1,
       "comments": 0,
       "recollects": 1,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーバニエンス"
+    },
+    {
+      "post_id": "1700353963096395",
+      "created_at": "2025-11-23 11:32:10",
+      "username": "room_f5b9adc3d2",
+      "fullname": "あすか",
+      "user_rank": 1,
+      "item_id": "P001",
+      "item_name": "ハーバニエンス ハーブガーデンセット",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
+      "post_url": "https://room.rakuten.co.jp/room_f5b9adc3d2/1700353963096395",
+      "price": 3480,
+      "from_service": "room",
+      "likes": 1,
+      "comments": 0,
+      "recollects": 0,
       "detail_views": 0,
       "influence_points": 0,
       "item_short": "ハーバニエンス"
@@ -26293,14 +26274,14 @@
       "item_id": "P008",
       "item_name": "ビタスポットセラム",
       "item_short": "ビタスポットセラム",
-      "posts": 115,
-      "likes": 1306,
+      "posts": 114,
+      "likes": 1287,
       "comments": 15,
       "recollects": 5,
       "latest": "2026-10-05 23:24:44",
-      "likes_per_post": 11.4,
+      "likes_per_post": 11.3,
       "recollect_rate": 0.04,
-      "influence": 1321
+      "influence": 1302
     },
     {
       "item_id": "P009",
@@ -26949,7 +26930,7 @@
     },
     {
       "username": "room_chaco355",
-      "fullname": "chaco355🐶買いまわり中",
+      "fullname": "chaco355🐶福袋チェック",
       "posts": 1,
       "total_likes": 50,
       "rank": 4
@@ -28476,8 +28457,8 @@
     },
     {
       "day": "2026-09-22",
-      "n": 12,
-      "likes": 111
+      "n": 11,
+      "likes": 92
     },
     {
       "day": "2026-09-23",
@@ -28906,7 +28887,7 @@
     },
     {
       "item_id": "P008",
-      "total": 115,
+      "total": 114,
       "recent": 0,
       "prior": 0,
       "recent_likes": 0,
@@ -28958,7 +28939,7 @@
       "i": "ハーブラピール"
     },
     {
-      "l": 1306,
+      "l": 1287,
       "r": 5,
       "i": "ビタスポットセラム"
     },
