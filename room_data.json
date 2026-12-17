@@ -2,16 +2,16 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-17 03:33 JST",
+    "generated_at": "2026-12-17 13:07 JST",
     "snapshots": 1
   },
   "summary": {
-    "posts": 1374,
-    "users": 1085,
+    "posts": 1373,
+    "users": 1083,
     "items": 9,
-    "likes": 20796,
+    "likes": 20793,
     "comments": 348,
-    "recollects": 99
+    "recollects": 98
   },
   "posts": [
     {
@@ -702,7 +702,7 @@
       "post_id": "1700383399250388",
       "created_at": "2026-06-25 02:19:19",
       "username": "room_e1c24bbeed",
-      "fullname": "Keihime🧸💛ご訪問遅れてます",
+      "fullname": "Keihime🧸💛多忙につき遅れ💭",
       "user_rank": 4,
       "item_id": "P007",
       "item_name": "ハーブラピール",
@@ -2963,7 +2963,7 @@
       "post_id": "1700239502085448",
       "created_at": "2024-03-02 20:56:43",
       "username": "room_aabf9c0ce4",
-      "fullname": "ひなた☆12/10ご購入感謝です❤️",
+      "fullname": "ひなた☆12/15ご購入感謝です❤️",
       "user_rank": 4,
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
@@ -16393,25 +16393,6 @@
       "item_short": "ハーブラピール"
     },
     {
-      "post_id": "1700381981306376",
-      "created_at": "2026-06-13 06:59:17",
-      "username": "room_fc4bb1aa1d",
-      "fullname": "はにまる",
-      "user_rank": 2,
-      "item_id": "P007",
-      "item_name": "ハーブラピール",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
-      "post_url": "https://room.rakuten.co.jp/room_fc4bb1aa1d/1700381981306376",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 2,
-      "comments": 0,
-      "recollects": 1,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーブラピール"
-    },
-    {
       "post_id": "1700381189691159",
       "created_at": "2026-06-07 09:45:29",
       "username": "renapii",
@@ -19024,25 +19005,6 @@
       "item_name": "グルタスキントナー",
       "item_url": "https://item.rakuten.co.jp/aokinomori/glutathione/",
       "post_url": "https://room.rakuten.co.jp/masc55/1700374940649307",
-      "price": 3300,
-      "from_service": "room",
-      "likes": 1,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "グルタスキントナー"
-    },
-    {
-      "post_id": "1700373850945291",
-      "created_at": "2026-04-07 21:27:27",
-      "username": "room_e2743dcea3",
-      "fullname": "梨奈",
-      "user_rank": 1,
-      "item_id": "P004",
-      "item_name": "グルタスキントナー",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/glutathione/",
-      "post_url": "https://room.rakuten.co.jp/room_e2743dcea3/1700373850945291",
       "price": 3300,
       "from_service": "room",
       "likes": 1,
@@ -25684,6 +25646,25 @@
       "item_short": "ハーブラピール"
     },
     {
+      "post_id": "1700382178225245",
+      "created_at": "2026-06-14 21:51:33",
+      "username": "room_99d1009f18",
+      "fullname": "🌸YUKI",
+      "user_rank": 1,
+      "item_id": "P007",
+      "item_name": "ハーブラピール",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
+      "post_url": "https://room.rakuten.co.jp/room_99d1009f18/1700382178225245",
+      "price": 3480,
+      "from_service": "room",
+      "likes": 0,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーブラピール"
+    },
+    {
       "post_id": "1700392429688122",
       "created_at": "2026-09-09 21:51:19",
       "username": "room_9eedd2297a",
@@ -26165,14 +26146,14 @@
       "item_id": "P004",
       "item_name": "グルタスキントナー",
       "item_short": "グルタスキントナー",
-      "posts": 78,
-      "likes": 1359,
+      "posts": 77,
+      "likes": 1358,
       "comments": 54,
       "recollects": 5,
       "latest": "2026-10-22 15:23:21",
-      "likes_per_post": 17.4,
+      "likes_per_post": 17.6,
       "recollect_rate": 0.06,
-      "influence": 1374
+      "influence": 1373
     },
     {
       "item_id": "P005",
@@ -26205,13 +26186,13 @@
       "item_name": "ハーブラピール",
       "item_short": "ハーブラピール",
       "posts": 198,
-      "likes": 4334,
+      "likes": 4332,
       "comments": 84,
-      "recollects": 13,
+      "recollects": 12,
       "latest": "2026-11-17 22:04:11",
       "likes_per_post": 21.9,
-      "recollect_rate": 0.07,
-      "influence": 4373
+      "recollect_rate": 0.06,
+      "influence": 4368
     },
     {
       "item_id": "P008",
@@ -26516,7 +26497,7 @@
     },
     {
       "username": "room_e1c24bbeed",
-      "fullname": "Keihime🧸💛ご訪問遅れてます",
+      "fullname": "Keihime🧸💛多忙につき遅れ💭",
       "posts": 1,
       "total_likes": 129,
       "rank": 4
@@ -26921,18 +26902,18 @@
       "rank": 3
     },
     {
-      "username": "room_93696398bd",
-      "fullname": "Kozu♡いつも感謝☺️🌷",
-      "posts": 2,
-      "total_likes": 44,
-      "rank": 4
-    },
-    {
       "username": "misaroom_0264595a8d",
       "fullname": "みさ",
       "posts": 1,
       "total_likes": 44,
       "rank": 3
+    },
+    {
+      "username": "room_93696398bd",
+      "fullname": "Kozu♡いつも感謝☺️🌷",
+      "posts": 2,
+      "total_likes": 44,
+      "rank": 4
     },
     {
       "username": "room_emerald_m",
@@ -27705,8 +27686,8 @@
     },
     {
       "day": "2026-04-07",
-      "n": 5,
-      "likes": 85
+      "n": 4,
+      "likes": 84
     },
     {
       "day": "2026-04-08",
@@ -27980,12 +27961,12 @@
     },
     {
       "day": "2026-06-13",
-      "n": 5,
-      "likes": 19
+      "n": 4,
+      "likes": 17
     },
     {
       "day": "2026-06-14",
-      "n": 1,
+      "n": 2,
       "likes": 2
     },
     {
@@ -28816,7 +28797,7 @@
     },
     {
       "item_id": "P004",
-      "total": 78,
+      "total": 77,
       "recent": 0,
       "prior": 0,
       "recent_likes": 0,
@@ -28872,7 +28853,7 @@
       "i": "ビアス"
     },
     {
-      "l": 1359,
+      "l": 1358,
       "r": 5,
       "i": "グルタスキントナー"
     },
@@ -28887,8 +28868,8 @@
       "i": "レチノソームショット"
     },
     {
-      "l": 4334,
-      "r": 13,
+      "l": 4332,
+      "r": 12,
       "i": "ハーブラピール"
     },
     {
