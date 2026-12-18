@@ -2,16 +2,16 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-18 23:34 JST",
+    "generated_at": "2026-12-19 05:15 JST",
     "snapshots": 1
   },
   "summary": {
-    "posts": 1373,
-    "users": 1083,
+    "posts": 1371,
+    "users": 1082,
     "items": 9,
-    "likes": 20787,
+    "likes": 20776,
     "comments": 348,
-    "recollects": 98
+    "recollects": 97
   },
   "posts": [
     {
@@ -702,7 +702,7 @@
       "post_id": "1700383399250388",
       "created_at": "2026-06-25 02:19:19",
       "username": "room_e1c24bbeed",
-      "fullname": "Keihime🧸💛多忙につき遅れ💭",
+      "fullname": "Keihime🧸💛お礼プロフにて💐",
       "user_rank": 4,
       "item_id": "P007",
       "item_name": "ハーブラピール",
@@ -1158,7 +1158,7 @@
       "post_id": "1700325363631987",
       "created_at": "2025-07-21 16:44:30",
       "username": "room_fa1275f03c",
-      "fullname": "ikrmrry♡ありがとうございます💕",
+      "fullname": "ikrmrry♡ 買ってよかったもの♡",
       "user_rank": 4,
       "item_id": "P007",
       "item_name": "ハーブラピール",
@@ -1709,7 +1709,7 @@
       "post_id": "1700393858422113",
       "created_at": "2026-09-20 21:41:55",
       "username": "room_e52c611b0e",
-      "fullname": "tacos🍀⑨日感謝❤(ӦｖӦ｡)",
+      "fullname": "tacos🍀いつも感謝❤(ӦｖӦ｡)",
       "user_rank": 4,
       "item_id": "P005",
       "item_name": "リノクル",
@@ -2963,7 +2963,7 @@
       "post_id": "1700239502085448",
       "created_at": "2024-03-02 20:56:43",
       "username": "room_aabf9c0ce4",
-      "fullname": "ひなた☆12/15ご購入感謝です❤️",
+      "fullname": "ひなた☆12/18ご購入感謝です❤️",
       "user_rank": 4,
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
@@ -9249,25 +9249,6 @@
       "item_short": "リノクル"
     },
     {
-      "post_id": "1700372043564734",
-      "created_at": "2026-03-23 18:31:51",
-      "username": "fukuro-fuuchan",
-      "fullname": "福黒",
-      "user_rank": 3,
-      "item_id": "P005",
-      "item_name": "リノクル",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-linokle/",
-      "post_url": "https://room.rakuten.co.jp/fukuro-fuuchan/1700372043564734",
-      "price": 5980,
-      "from_service": "room",
-      "likes": 5,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "リノクル"
-    },
-    {
       "post_id": "1700371947925383",
       "created_at": "2026-03-22 21:18:18",
       "username": "room_0d0d05433d",
@@ -9971,44 +9952,6 @@
       "item_short": "ハーバニエンス"
     },
     {
-      "post_id": "1700388681839209",
-      "created_at": "2026-08-10 13:54:36",
-      "username": "room_7d7ce39625",
-      "fullname": "らい",
-      "user_rank": 1,
-      "item_id": "P001",
-      "item_name": "ハーバニエンス ハーブガーデンセット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/room_7d7ce39625/1700388681839209",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 4,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーバニエンス"
-    },
-    {
-      "post_id": "1700388681643161",
-      "created_at": "2026-08-10 13:52:11",
-      "username": "room_1000942",
-      "fullname": "うめ～40代無添加シンプル大好き専業主婦",
-      "user_rank": 3,
-      "item_id": "P001",
-      "item_name": "ハーバニエンス ハーブガーデンセット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/room_1000942/1700388681643161",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 4,
-      "comments": 0,
-      "recollects": 1,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーバニエンス"
-    },
-    {
       "post_id": "1700381627800426",
       "created_at": "2026-06-10 11:10:13",
       "username": "room_2c7fdf622f",
@@ -10094,6 +10037,25 @@
       "item_name": "ハーバニエンス ハーブガーデンセット",
       "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
       "post_url": "https://room.rakuten.co.jp/room_shoko.gunsou10/1700357719067111",
+      "price": 3480,
+      "from_service": "room",
+      "likes": 4,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーバニエンス"
+    },
+    {
+      "post_id": "1700388681643161",
+      "created_at": "2026-08-10 13:52:11",
+      "username": "room_1000942",
+      "fullname": "うめ～40代無添加シンプル大好き専業主婦",
+      "user_rank": 3,
+      "item_id": "P001",
+      "item_name": "ハーバニエンス ハーブガーデンセット",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
+      "post_url": "https://room.rakuten.co.jp/room_1000942/1700388681643161",
       "price": 3480,
       "from_service": "room",
       "likes": 4,
@@ -12070,25 +12032,6 @@
       "item_name": "ハーバニエンス ハーブガーデンセット",
       "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
       "post_url": "https://room.rakuten.co.jp/room_10f06391ab/1700370058556651",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 3,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーバニエンス"
-    },
-    {
-      "post_id": "1700365087074105",
-      "created_at": "2026-01-28 16:33:23",
-      "username": "fukuro-fuuchan",
-      "fullname": "福黒",
-      "user_rank": 3,
-      "item_id": "P001",
-      "item_name": "ハーバニエンス ハーブガーデンセット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/fukuro-fuuchan/1700365087074105",
       "price": 3480,
       "from_service": "room",
       "likes": 3,
@@ -16773,25 +16716,6 @@
       "item_short": "ジェルバームクレンジング"
     },
     {
-      "post_id": "1700353963096395",
-      "created_at": "2025-11-23 11:32:10",
-      "username": "room_f5b9adc3d2",
-      "fullname": "あすか",
-      "user_rank": 1,
-      "item_id": "P001",
-      "item_name": "ハーバニエンス ハーブガーデンセット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/room_f5b9adc3d2/1700353963096395",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 1,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーバニエンス"
-    },
-    {
       "post_id": "1700353962945413",
       "created_at": "2025-11-23 11:31:35",
       "username": "room_33cb9cc22f",
@@ -16806,6 +16730,25 @@
       "likes": 1,
       "comments": 0,
       "recollects": 1,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーバニエンス"
+    },
+    {
+      "post_id": "1700353963096395",
+      "created_at": "2025-11-23 11:32:10",
+      "username": "room_f5b9adc3d2",
+      "fullname": "あすか",
+      "user_rank": 1,
+      "item_id": "P001",
+      "item_name": "ハーバニエンス ハーブガーデンセット",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
+      "post_url": "https://room.rakuten.co.jp/room_f5b9adc3d2/1700353963096395",
+      "price": 3480,
+      "from_service": "room",
+      "likes": 1,
+      "comments": 0,
+      "recollects": 0,
       "detail_views": 0,
       "influence_points": 0,
       "item_short": "ハーバニエンス"
@@ -17498,7 +17441,7 @@
       "post_id": "1700371993362293",
       "created_at": "2026-03-23 09:05:42",
       "username": "room_6a293a39e1",
-      "fullname": "たか",
+      "fullname": "たか｜在宅ワーク道具",
       "user_rank": 1,
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
@@ -19841,6 +19784,25 @@
       "item_name": "リノクル",
       "item_url": "https://item.rakuten.co.jp/aokinomori/s-linokle/",
       "post_url": "https://room.rakuten.co.jp/room_1720873fb4/1700347622304252",
+      "price": 5980,
+      "from_service": "room",
+      "likes": 1,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "リノクル"
+    },
+    {
+      "post_id": "1700345951472340",
+      "created_at": "2025-10-20 09:57:47",
+      "username": "room_dd96472da8",
+      "fullname": "みのりん🪴",
+      "user_rank": 1,
+      "item_id": "P005",
+      "item_name": "リノクル",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/s-linokle/",
+      "post_url": "https://room.rakuten.co.jp/room_dd96472da8/1700345951472340",
       "price": 5980,
       "from_service": "room",
       "likes": 1,
@@ -26107,14 +26069,14 @@
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
       "item_short": "ハーバニエンス",
-      "posts": 195,
-      "likes": 2162,
+      "posts": 193,
+      "likes": 2155,
       "comments": 23,
-      "recollects": 9,
+      "recollects": 8,
       "latest": "2026-11-18 21:20:03",
-      "likes_per_post": 11.1,
-      "recollect_rate": 0.05,
-      "influence": 2189
+      "likes_per_post": 11.2,
+      "recollect_rate": 0.04,
+      "influence": 2179
     },
     {
       "item_id": "P002",
@@ -26160,13 +26122,13 @@
       "item_name": "リノクル",
       "item_short": "リノクル",
       "posts": 197,
-      "likes": 1869,
+      "likes": 1865,
       "comments": 18,
       "recollects": 14,
       "latest": "2026-11-04 19:26:34",
       "likes_per_post": 9.5,
       "recollect_rate": 0.07,
-      "influence": 1911
+      "influence": 1907
     },
     {
       "item_id": "P006",
@@ -26497,7 +26459,7 @@
     },
     {
       "username": "room_e1c24bbeed",
-      "fullname": "Keihime🧸💛多忙につき遅れ💭",
+      "fullname": "Keihime🧸💛お礼プロフにて💐",
       "posts": 1,
       "total_likes": 129,
       "rank": 4
@@ -26602,7 +26564,7 @@
     },
     {
       "username": "room_fa1275f03c",
-      "fullname": "ikrmrry♡ありがとうございます💕",
+      "fullname": "ikrmrry♡ 買ってよかったもの♡",
       "posts": 1,
       "total_likes": 87,
       "rank": 4
@@ -26805,7 +26767,7 @@
     },
     {
       "username": "room_e52c611b0e",
-      "fullname": "tacos🍀⑨日感謝❤(ӦｖӦ｡)",
+      "fullname": "tacos🍀いつも感謝❤(ӦｖӦ｡)",
       "posts": 1,
       "total_likes": 59,
       "rank": 4
@@ -27190,6 +27152,11 @@
       "likes": 1
     },
     {
+      "day": "2025-10-20",
+      "n": 1,
+      "likes": 1
+    },
+    {
       "day": "2025-10-22",
       "n": 1,
       "likes": 8
@@ -27446,8 +27413,8 @@
     },
     {
       "day": "2026-01-28",
-      "n": 5,
-      "likes": 13
+      "n": 4,
+      "likes": 10
     },
     {
       "day": "2026-01-29",
@@ -27636,8 +27603,8 @@
     },
     {
       "day": "2026-03-23",
-      "n": 12,
-      "likes": 29
+      "n": 11,
+      "likes": 24
     },
     {
       "day": "2026-03-24",
@@ -28216,8 +28183,8 @@
     },
     {
       "day": "2026-08-10",
-      "n": 3,
-      "likes": 10
+      "n": 2,
+      "likes": 6
     },
     {
       "day": "2026-08-11",
@@ -28810,7 +28777,7 @@
     },
     {
       "item_id": "P001",
-      "total": 195,
+      "total": 193,
       "recent": 0,
       "prior": 0,
       "recent_likes": 0,
@@ -28843,8 +28810,8 @@
   ],
   "scatter": [
     {
-      "l": 2162,
-      "r": 9,
+      "l": 2155,
+      "r": 8,
       "i": "ハーバニエンス"
     },
     {
@@ -28863,7 +28830,7 @@
       "i": "グルタスキントナー"
     },
     {
-      "l": 1869,
+      "l": 1865,
       "r": 14,
       "i": "リノクル"
     },
