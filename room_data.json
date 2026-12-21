@@ -2,14 +2,14 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-21 12:26 JST",
+    "generated_at": "2026-12-22 02:26 JST",
     "snapshots": 1
   },
   "summary": {
     "posts": 1368,
     "users": 1080,
     "items": 9,
-    "likes": 20691,
+    "likes": 20690,
     "comments": 347,
     "recollects": 93
   },
@@ -1755,7 +1755,7 @@
       "post_url": "https://room.rakuten.co.jp/room_6c3163a100/1700381256196373",
       "price": 3960,
       "from_service": "room",
-      "likes": 57,
+      "likes": 56,
       "comments": 2,
       "recollects": 0,
       "detail_views": 0,
@@ -2431,7 +2431,7 @@
       "post_id": "1700343251131296",
       "created_at": "2025-10-08 21:26:14",
       "username": "room_510bbc4516",
-      "fullname": "rin 日常をちょっと楽しくする愛用品",
+      "fullname": "yori 日常をちょっと楽しくする愛用品",
       "user_rank": 1,
       "item_id": "P006",
       "item_name": "レチノソームショット",
@@ -2944,7 +2944,7 @@
       "post_id": "1700239502085448",
       "created_at": "2024-03-02 20:56:43",
       "username": "room_aabf9c0ce4",
-      "fullname": "ひなた☆12/18ご購入感謝です❤️",
+      "fullname": "ひなた☆12/20ご購入感謝です❤️",
       "user_rank": 4,
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
@@ -3096,7 +3096,7 @@
       "post_id": "1700350348104300",
       "created_at": "2025-11-08 07:37:15",
       "username": "akitty",
-      "fullname": "あーてぃ🍀15(◡‿◡ฺ✿)",
+      "fullname": "あーてぃ🍀⑳㉑(◡‿◡ฺ✿)",
       "user_rank": 4,
       "item_id": "P007",
       "item_name": "ハーブラピール",
@@ -4293,7 +4293,7 @@
       "post_id": "1700381075726155",
       "created_at": "2026-06-06 14:05:28",
       "username": "room_8089671927",
-      "fullname": "💎アロハ🕊️ゆる身体に優しい🔥温活",
+      "fullname": "💎アロハ🕊️20ありがとう🔥温活",
       "user_rank": 4,
       "item_id": "P003",
       "item_name": "ビアス",
@@ -12254,7 +12254,7 @@
       "post_id": "1700385646280243",
       "created_at": "2026-07-14 12:39:49",
       "username": "tsukiroom__",
-      "fullname": "0歳ママの育児と暮らし",
+      "fullname": "1歳ママの育児と暮らし",
       "user_rank": 2,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
@@ -14268,7 +14268,7 @@
       "post_id": "1700383439157392",
       "created_at": "2026-06-25 12:26:00",
       "username": "room_3765fa2bf8",
-      "fullname": "Miii",
+      "fullname": "RINOA Beauty by Miii",
       "user_rank": 4,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
@@ -25421,7 +25421,7 @@
       "post_id": "1700383444757170",
       "created_at": "2026-06-25 13:12:21",
       "username": "room_3765fa2bf8",
-      "fullname": "Miii",
+      "fullname": "RINOA Beauty by Miii",
       "user_rank": 4,
       "item_id": "P007",
       "item_name": "ハーブラピール",
@@ -26078,13 +26078,13 @@
       "item_name": "レチノソームショット",
       "item_short": "レチノソームショット",
       "posts": 199,
-      "likes": 2371,
+      "likes": 2370,
       "comments": 43,
       "recollects": 23,
       "latest": "2026-10-22 11:11:12",
       "likes_per_post": 11.9,
       "recollect_rate": 0.12,
-      "influence": 2440
+      "influence": 2439
     },
     {
       "item_id": "P007",
@@ -26376,7 +26376,7 @@
       "username": "room_6c3163a100",
       "fullname": "みったん✨美容とからだにいいもの🌿",
       "posts": 3,
-      "total_likes": 136,
+      "total_likes": 135,
       "rank": 4
     },
     {
@@ -27847,7 +27847,7 @@
     {
       "day": "2026-06-07",
       "n": 18,
-      "likes": 105
+      "likes": 104
     },
     {
       "day": "2026-06-08",
@@ -28778,7 +28778,7 @@
       "i": "リノクル"
     },
     {
-      "l": 2371,
+      "l": 2370,
       "r": 23,
       "i": "レチノソームショット"
     },
