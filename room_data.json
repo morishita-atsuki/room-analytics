@@ -2,16 +2,16 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-21 04:43 JST",
+    "generated_at": "2026-12-21 12:26 JST",
     "snapshots": 1
   },
   "summary": {
-    "posts": 1370,
-    "users": 1081,
+    "posts": 1368,
+    "users": 1080,
     "items": 9,
-    "likes": 20694,
-    "comments": 348,
-    "recollects": 94
+    "likes": 20691,
+    "comments": 347,
+    "recollects": 93
   },
   "posts": [
     {
@@ -56,7 +56,7 @@
       "post_id": "1700382785286136",
       "created_at": "2026-06-20 07:02:38",
       "username": "room_ce6e8ec13d",
-      "fullname": "kimidori55🌱19日感謝✨😭",
+      "fullname": "kimidori55🌱ボチボチ",
       "user_rank": 4,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
@@ -702,7 +702,7 @@
       "post_id": "1700383399250388",
       "created_at": "2026-06-25 02:19:19",
       "username": "room_e1c24bbeed",
-      "fullname": "Keihime🧸💛購入品後程up💐",
+      "fullname": "Keihime🧸💛お礼プロフにて💐",
       "user_rank": 4,
       "item_id": "P007",
       "item_name": "ハーブラピール",
@@ -919,8 +919,8 @@
       "post_url": "https://room.rakuten.co.jp/room_ad0cd4e608/1700366915254287",
       "price": 3480,
       "from_service": "room",
-      "likes": 115,
-      "comments": 3,
+      "likes": 114,
+      "comments": 2,
       "recollects": 0,
       "detail_views": 0,
       "influence_points": 0,
@@ -1880,7 +1880,7 @@
       "post_id": "1700353885885134",
       "created_at": "2025-11-23 01:16:51",
       "username": "room_chaco355",
-      "fullname": "chaco355🐶クリスマス🎁",
+      "fullname": "chaco355🐶正月準備",
       "user_rank": 4,
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
@@ -4293,7 +4293,7 @@
       "post_id": "1700381075726155",
       "created_at": "2026-06-06 14:05:28",
       "username": "room_8089671927",
-      "fullname": "💎アロハ🕊️5のつく日&勝倍🔥温活",
+      "fullname": "💎アロハ🕊️ゆる身体に優しい🔥温活",
       "user_rank": 4,
       "item_id": "P003",
       "item_name": "ビアス",
@@ -10450,7 +10450,7 @@
       "created_at": "2026-06-26 00:06:49",
       "username": "room_4fd0ec62f1",
       "fullname": "のんのんままぁ",
-      "user_rank": 1,
+      "user_rank": 3,
       "item_id": "P003",
       "item_name": "ビアス",
       "item_url": "https://item.rakuten.co.jp/aokinomori/bius/",
@@ -11472,25 +11472,6 @@
       "item_short": "ハーブラピール"
     },
     {
-      "post_id": "1700390488110102",
-      "created_at": "2026-08-26 20:26:24",
-      "username": "kabo.222",
-      "fullname": "かぼち　しばらくおやすみします🥺",
-      "user_rank": 4,
-      "item_id": "P008",
-      "item_name": "ビタスポットセラム",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/myc-skinity-serum/",
-      "post_url": "https://room.rakuten.co.jp/kabo.222/1700390488110102",
-      "price": 3990,
-      "from_service": "room",
-      "likes": 4,
-      "comments": 0,
-      "recollects": 1,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ビタスポットセラム"
-    },
-    {
       "post_id": "1700380152990368",
       "created_at": "2026-05-31 00:46:48",
       "username": "room_eaff173b4a",
@@ -11538,6 +11519,25 @@
       "item_name": "ビタスポットセラム",
       "item_url": "https://item.rakuten.co.jp/aokinomori/myc-skinity-serum/",
       "post_url": "https://room.rakuten.co.jp/room_441cd6ebbf/1700373642867315",
+      "price": 3990,
+      "from_service": "room",
+      "likes": 4,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ビタスポットセラム"
+    },
+    {
+      "post_id": "1700390488110102",
+      "created_at": "2026-08-26 20:26:24",
+      "username": "kabo.222",
+      "fullname": "かぼち　しばらくおやすみします🥺",
+      "user_rank": 4,
+      "item_id": "P008",
+      "item_name": "ビタスポットセラム",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/myc-skinity-serum/",
+      "post_url": "https://room.rakuten.co.jp/kabo.222/1700390488110102",
       "price": 3990,
       "from_service": "room",
       "likes": 4,
@@ -16336,25 +16336,6 @@
       "item_short": "ビタスポットセラム"
     },
     {
-      "post_id": "1700388831800426",
-      "created_at": "2026-08-11 19:53:26",
-      "username": "room_617ecddf0a",
-      "fullname": "humiko",
-      "user_rank": 1,
-      "item_id": "P008",
-      "item_name": "ビタスポットセラム",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/myc-skinity-serum/",
-      "post_url": "https://room.rakuten.co.jp/room_617ecddf0a/1700388831800426",
-      "price": 3990,
-      "from_service": "room",
-      "likes": 2,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ビタスポットセラム"
-    },
-    {
       "post_id": "1700381643822189",
       "created_at": "2026-06-10 13:09:08",
       "username": "room_e4e4970f64",
@@ -16621,25 +16602,6 @@
       "item_short": "ジェルバームクレンジング"
     },
     {
-      "post_id": "1700353962945413",
-      "created_at": "2025-11-23 11:31:35",
-      "username": "room_33cb9cc22f",
-      "fullname": "tonto｜お得＆ふるさと納税も紹介",
-      "user_rank": 3,
-      "item_id": "P001",
-      "item_name": "ハーバニエンス ハーブガーデンセット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/room_33cb9cc22f/1700353962945413",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 1,
-      "comments": 0,
-      "recollects": 1,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーバニエンス"
-    },
-    {
       "post_id": "1700353963096395",
       "created_at": "2025-11-23 11:32:10",
       "username": "room_f5b9adc3d2",
@@ -16654,6 +16616,25 @@
       "likes": 1,
       "comments": 0,
       "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーバニエンス"
+    },
+    {
+      "post_id": "1700353962945413",
+      "created_at": "2025-11-23 11:31:35",
+      "username": "room_33cb9cc22f",
+      "fullname": "tonto｜お得＆ふるさと納税も紹介",
+      "user_rank": 3,
+      "item_id": "P001",
+      "item_name": "ハーバニエンス ハーブガーデンセット",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
+      "post_url": "https://room.rakuten.co.jp/room_33cb9cc22f/1700353962945413",
+      "price": 3480,
+      "from_service": "room",
+      "likes": 1,
+      "comments": 0,
+      "recollects": 1,
       "detail_views": 0,
       "influence_points": 0,
       "item_short": "ハーバニエンス"
@@ -25722,25 +25703,6 @@
       "item_short": "ビタスポットセラム"
     },
     {
-      "post_id": "1700390488218100",
-      "created_at": "2026-08-26 20:27:07",
-      "username": "room_c998ed7e10",
-      "fullname": "まいにちセレクトdays",
-      "user_rank": 3,
-      "item_id": "P008",
-      "item_name": "ビタスポットセラム",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/myc-skinity-serum/",
-      "post_url": "https://room.rakuten.co.jp/room_c998ed7e10/1700390488218100",
-      "price": 3990,
-      "from_service": "room",
-      "likes": 0,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ビタスポットセラム"
-    },
-    {
       "post_id": "1700386300495535",
       "created_at": "2026-07-20 09:17:46",
       "username": "room_62311ec62b",
@@ -26129,26 +26091,26 @@
       "item_name": "ハーブラピール",
       "item_short": "ハーブラピール",
       "posts": 198,
-      "likes": 4273,
-      "comments": 84,
+      "likes": 4272,
+      "comments": 83,
       "recollects": 12,
       "latest": "2026-11-17 22:04:11",
       "likes_per_post": 21.6,
       "recollect_rate": 0.06,
-      "influence": 4309
+      "influence": 4308
     },
     {
       "item_id": "P008",
       "item_name": "ビタスポットセラム",
       "item_short": "ビタスポットセラム",
-      "posts": 113,
-      "likes": 1286,
+      "posts": 111,
+      "likes": 1284,
       "comments": 15,
-      "recollects": 4,
+      "recollects": 3,
       "latest": "2026-10-05 23:24:44",
-      "likes_per_post": 11.4,
-      "recollect_rate": 0.04,
-      "influence": 1298
+      "likes_per_post": 11.6,
+      "recollect_rate": 0.03,
+      "influence": 1293
     },
     {
       "item_id": "P009",
@@ -26188,7 +26150,7 @@
     },
     {
       "username": "room_ce6e8ec13d",
-      "fullname": "kimidori55🌱19日感謝✨😭",
+      "fullname": "kimidori55🌱ボチボチ",
       "posts": 1,
       "total_likes": 418,
       "rank": 4
@@ -26440,7 +26402,7 @@
     },
     {
       "username": "room_e1c24bbeed",
-      "fullname": "Keihime🧸💛購入品後程up💐",
+      "fullname": "Keihime🧸💛お礼プロフにて💐",
       "posts": 1,
       "total_likes": 129,
       "rank": 4
@@ -26505,7 +26467,7 @@
       "username": "room_ad0cd4e608",
       "fullname": "🌸ゆちなな🌸40代コスパ美容🌸",
       "posts": 1,
-      "total_likes": 115,
+      "total_likes": 114,
       "rank": 3
     },
     {
@@ -26790,7 +26752,7 @@
     },
     {
       "username": "room_chaco355",
-      "fullname": "chaco355🐶クリスマス🎁",
+      "fullname": "chaco355🐶正月準備",
       "posts": 1,
       "total_likes": 50,
       "rank": 4
@@ -27430,7 +27392,7 @@
     {
       "day": "2026-02-11",
       "n": 1,
-      "likes": 115
+      "likes": 114
     },
     {
       "day": "2026-02-15",
@@ -28169,8 +28131,8 @@
     },
     {
       "day": "2026-08-11",
-      "n": 2,
-      "likes": 3
+      "n": 1,
+      "likes": 1
     },
     {
       "day": "2026-08-13",
@@ -28219,7 +28181,7 @@
     },
     {
       "day": "2026-08-26",
-      "n": 16,
+      "n": 15,
       "likes": 116
     },
     {
@@ -28774,7 +28736,7 @@
     },
     {
       "item_id": "P008",
-      "total": 113,
+      "total": 111,
       "recent": 0,
       "prior": 0,
       "recent_likes": 0,
@@ -28821,13 +28783,13 @@
       "i": "レチノソームショット"
     },
     {
-      "l": 4273,
+      "l": 4272,
       "r": 12,
       "i": "ハーブラピール"
     },
     {
-      "l": 1286,
-      "r": 4,
+      "l": 1284,
+      "r": 3,
       "i": "ビタスポットセラム"
     },
     {
