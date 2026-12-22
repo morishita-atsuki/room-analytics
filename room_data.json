@@ -2,16 +2,16 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-22 02:26 JST",
+    "generated_at": "2026-12-22 14:01 JST",
     "snapshots": 1
   },
   "summary": {
-    "posts": 1368,
-    "users": 1080,
+    "posts": 1367,
+    "users": 1079,
     "items": 9,
-    "likes": 20690,
+    "likes": 20704,
     "comments": 347,
-    "recollects": 93
+    "recollects": 91
   },
   "posts": [
     {
@@ -1880,7 +1880,7 @@
       "post_id": "1700353885885134",
       "created_at": "2025-11-23 01:16:51",
       "username": "room_chaco355",
-      "fullname": "chaco355🐶正月準備",
+      "fullname": "chaco355🐶正月準備・開封の儀",
       "user_rank": 4,
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
@@ -4243,6 +4243,25 @@
       "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
       "post_url": "https://room.rakuten.co.jp/room_aomizumama/1700365384949135",
       "price": 3480,
+      "from_service": "room",
+      "likes": 15,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーブラピール"
+    },
+    {
+      "post_id": "1700353151476109",
+      "created_at": "2025-11-20 05:48:43",
+      "username": "room_tasodesu",
+      "fullname": "うさこ♡ 便利・健康・おしゃれ♡",
+      "user_rank": 4,
+      "item_id": "P007",
+      "item_name": "ハーブラピール",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
+      "post_url": "https://room.rakuten.co.jp/room_tasodesu/1700353151476109",
+      "price": 4980,
       "from_service": "room",
       "likes": 15,
       "comments": 0,
@@ -7219,7 +7238,7 @@
       "post_id": "1700372264238239",
       "created_at": "2026-03-25 13:43:48",
       "username": "room_12d8f85a3b",
-      "fullname": "にゃんこ🐈🐾コメ返遅めです🙏",
+      "fullname": "にゃんこ🐈🐾ゆっくりです🙏",
       "user_rank": 4,
       "item_id": "P007",
       "item_name": "ハーブラピール",
@@ -10427,25 +10446,6 @@
       "item_short": "ビアス"
     },
     {
-      "post_id": "1700386434986294",
-      "created_at": "2026-07-21 11:17:08",
-      "username": "room_8f65e2c3dd",
-      "fullname": "TAKA",
-      "user_rank": 1,
-      "item_id": "P003",
-      "item_name": "ビアス",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/bius/",
-      "post_url": "https://room.rakuten.co.jp/room_8f65e2c3dd/1700386434986294",
-      "price": 2980,
-      "from_service": "room",
-      "likes": 4,
-      "comments": 0,
-      "recollects": 1,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ビアス"
-    },
-    {
       "post_id": "1700383527272360",
       "created_at": "2026-06-26 00:06:49",
       "username": "room_4fd0ec62f1",
@@ -10512,6 +10512,25 @@
       "item_name": "ビアス",
       "item_url": "https://item.rakuten.co.jp/aokinomori/bius/",
       "post_url": "https://room.rakuten.co.jp/room_akiricha0529/1700394171565170",
+      "price": 2980,
+      "from_service": "room",
+      "likes": 4,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ビアス"
+    },
+    {
+      "post_id": "1700386434986294",
+      "created_at": "2026-07-21 11:17:08",
+      "username": "room_8f65e2c3dd",
+      "fullname": "TAKA",
+      "user_rank": 1,
+      "item_id": "P003",
+      "item_name": "ビアス",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/bius/",
+      "post_url": "https://room.rakuten.co.jp/room_8f65e2c3dd/1700386434986294",
       "price": 2980,
       "from_service": "room",
       "likes": 4,
@@ -12368,7 +12387,7 @@
       "post_id": "1700385990267115",
       "created_at": "2026-07-17 15:05:17",
       "username": "room_ae901bb662",
-      "fullname": "aya🌷3姉妹ママ",
+      "fullname": "aya🌷3姉妹➕もうすぐ男の子ママ",
       "user_rank": 4,
       "item_id": "P003",
       "item_name": "ビアス",
@@ -16602,25 +16621,6 @@
       "item_short": "ジェルバームクレンジング"
     },
     {
-      "post_id": "1700353963096395",
-      "created_at": "2025-11-23 11:32:10",
-      "username": "room_f5b9adc3d2",
-      "fullname": "あすか",
-      "user_rank": 1,
-      "item_id": "P001",
-      "item_name": "ハーバニエンス ハーブガーデンセット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/room_f5b9adc3d2/1700353963096395",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 1,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーバニエンス"
-    },
-    {
       "post_id": "1700353962945413",
       "created_at": "2025-11-23 11:31:35",
       "username": "room_33cb9cc22f",
@@ -16635,6 +16635,25 @@
       "likes": 1,
       "comments": 0,
       "recollects": 1,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーバニエンス"
+    },
+    {
+      "post_id": "1700353963096395",
+      "created_at": "2025-11-23 11:32:10",
+      "username": "room_f5b9adc3d2",
+      "fullname": "あすか",
+      "user_rank": 1,
+      "item_id": "P001",
+      "item_name": "ハーバニエンス ハーブガーデンセット",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
+      "post_url": "https://room.rakuten.co.jp/room_f5b9adc3d2/1700353963096395",
+      "price": 3480,
+      "from_service": "room",
+      "likes": 1,
+      "comments": 0,
+      "recollects": 0,
       "detail_views": 0,
       "influence_points": 0,
       "item_short": "ハーバニエンス"
@@ -20497,25 +20516,6 @@
       "item_short": "ハーブラピール"
     },
     {
-      "post_id": "1700395760045201",
-      "created_at": "2026-10-05 15:52:14",
-      "username": "room_3f50261fa9",
-      "fullname": "NARU／心が豊かになる人気商品紹介",
-      "user_rank": 3,
-      "item_id": "P007",
-      "item_name": "ハーブラピール",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
-      "post_url": "https://room.rakuten.co.jp/room_3f50261fa9/1700395760045201",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 1,
-      "comments": 0,
-      "recollects": 1,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーブラピール"
-    },
-    {
       "post_id": "1700395279065231",
       "created_at": "2026-10-02 01:15:47",
       "username": "room_75e3c8945b",
@@ -21466,15 +21466,15 @@
       "item_short": "ハーバニエンス"
     },
     {
-      "post_id": "1700349580141179",
-      "created_at": "2025-11-05 03:05:05",
-      "username": "room_f8ec1f5214",
-      "fullname": "Sara’s Picks🦋",
-      "user_rank": 1,
+      "post_id": "1700353894850327",
+      "created_at": "2025-11-23 02:59:55",
+      "username": "room_411360b6bd",
+      "fullname": "He makana puhi ana",
+      "user_rank": 2,
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
       "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/room_f8ec1f5214/1700349580141179",
+      "post_url": "https://room.rakuten.co.jp/room_411360b6bd/1700353894850327",
       "price": 3480,
       "from_service": "room",
       "likes": 0,
@@ -21485,15 +21485,15 @@
       "item_short": "ハーバニエンス"
     },
     {
-      "post_id": "1700353894850327",
-      "created_at": "2025-11-23 02:59:55",
-      "username": "room_411360b6bd",
-      "fullname": "He makana puhi ana",
-      "user_rank": 2,
+      "post_id": "1700349580141179",
+      "created_at": "2025-11-05 03:05:05",
+      "username": "room_f8ec1f5214",
+      "fullname": "Sara’s Picks🦋",
+      "user_rank": 1,
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
       "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/room_411360b6bd/1700353894850327",
+      "post_url": "https://room.rakuten.co.jp/room_f8ec1f5214/1700349580141179",
       "price": 3480,
       "from_service": "room",
       "likes": 0,
@@ -22705,7 +22705,7 @@
       "created_at": "2026-04-23 02:09:31",
       "username": "room_7f17f886bb",
       "fullname": "ロンママ🐶オススメ品紹介",
-      "user_rank": 2,
+      "user_rank": 3,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
       "item_url": "https://item.rakuten.co.jp/aokinomori/mycwhite/",
@@ -22986,25 +22986,6 @@
       "item_short": "ホワイトプラス"
     },
     {
-      "post_id": "1700386435151374",
-      "created_at": "2026-07-21 11:19:13",
-      "username": "room_617ecddf0a",
-      "fullname": "humiko",
-      "user_rank": 1,
-      "item_id": "P003",
-      "item_name": "ビアス",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/bius/",
-      "post_url": "https://room.rakuten.co.jp/room_617ecddf0a/1700386435151374",
-      "price": 2980,
-      "from_service": "room",
-      "likes": 0,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ビアス"
-    },
-    {
       "post_id": "1700386520112360",
       "created_at": "2026-07-22 05:36:05",
       "username": "room_a6dfa75c0a",
@@ -23043,15 +23024,15 @@
       "item_short": "ビアス"
     },
     {
-      "post_id": "1700383511872333",
-      "created_at": "2026-06-25 22:10:22",
-      "username": "room_7d2460fbfc",
-      "fullname": "淳之介",
+      "post_id": "1700385982689174",
+      "created_at": "2026-07-17 13:29:13",
+      "username": "room_b18d7cdfa5",
+      "fullname": "れい",
       "user_rank": 1,
       "item_id": "P003",
       "item_name": "ビアス",
       "item_url": "https://item.rakuten.co.jp/aokinomori/bius/",
-      "post_url": "https://room.rakuten.co.jp/room_7d2460fbfc/1700383511872333",
+      "post_url": "https://room.rakuten.co.jp/room_b18d7cdfa5/1700385982689174",
       "price": 2980,
       "from_service": "room",
       "likes": 0,
@@ -23062,15 +23043,15 @@
       "item_short": "ビアス"
     },
     {
-      "post_id": "1700385982689174",
-      "created_at": "2026-07-17 13:29:13",
-      "username": "room_b18d7cdfa5",
-      "fullname": "れい",
+      "post_id": "1700383511872333",
+      "created_at": "2026-06-25 22:10:22",
+      "username": "room_7d2460fbfc",
+      "fullname": "淳之介",
       "user_rank": 1,
       "item_id": "P003",
       "item_name": "ビアス",
       "item_url": "https://item.rakuten.co.jp/aokinomori/bius/",
-      "post_url": "https://room.rakuten.co.jp/room_b18d7cdfa5/1700385982689174",
+      "post_url": "https://room.rakuten.co.jp/room_7d2460fbfc/1700383511872333",
       "price": 2980,
       "from_service": "room",
       "likes": 0,
@@ -25000,25 +24981,6 @@
       "item_short": "ハーブラピール"
     },
     {
-      "post_id": "1700395760308212",
-      "created_at": "2026-10-05 15:54:36",
-      "username": "room_9e86008963",
-      "fullname": "norihiko",
-      "user_rank": 1,
-      "item_id": "P007",
-      "item_name": "ハーブラピール",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
-      "post_url": "https://room.rakuten.co.jp/room_9e86008963/1700395760308212",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 0,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーブラピール"
-    },
-    {
       "post_id": "1700395738282119",
       "created_at": "2026-10-05 12:32:53",
       "username": "room_476f6e9b64",
@@ -25589,6 +25551,25 @@
       "item_short": "ハーブラピール"
     },
     {
+      "post_id": "1700382094346135",
+      "created_at": "2026-06-14 07:33:21",
+      "username": "room_2e16b14cb0",
+      "fullname": "Manami11",
+      "user_rank": 1,
+      "item_id": "P007",
+      "item_name": "ハーブラピール",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
+      "post_url": "https://room.rakuten.co.jp/room_2e16b14cb0/1700382094346135",
+      "price": 3480,
+      "from_service": "room",
+      "likes": 0,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーブラピール"
+    },
+    {
       "post_id": "1700392429688122",
       "created_at": "2026-09-09 21:51:19",
       "username": "room_9eedd2297a",
@@ -26038,14 +26019,14 @@
       "item_id": "P003",
       "item_name": "ビアス",
       "item_short": "ビアス",
-      "posts": 131,
+      "posts": 130,
       "likes": 2711,
       "comments": 52,
-      "recollects": 10,
+      "recollects": 9,
       "latest": "2026-11-04 20:40:44",
-      "likes_per_post": 20.7,
-      "recollect_rate": 0.08,
-      "influence": 2741
+      "likes_per_post": 20.9,
+      "recollect_rate": 0.07,
+      "influence": 2738
     },
     {
       "item_id": "P004",
@@ -26091,13 +26072,13 @@
       "item_name": "ハーブラピール",
       "item_short": "ハーブラピール",
       "posts": 198,
-      "likes": 4272,
+      "likes": 4286,
       "comments": 83,
-      "recollects": 12,
+      "recollects": 11,
       "latest": "2026-11-17 22:04:11",
       "likes_per_post": 21.6,
       "recollect_rate": 0.06,
-      "influence": 4308
+      "influence": 4319
     },
     {
       "item_id": "P008",
@@ -26163,16 +26144,16 @@
       "rank": 4
     },
     {
-      "username": "niwatreena",
-      "fullname": "にわとりーな@皆様に感謝",
-      "posts": 3,
-      "total_likes": 381,
+      "username": "room_tasodesu",
+      "fullname": "うさこ♡ 便利・健康・おしゃれ♡",
+      "posts": 2,
+      "total_likes": 396,
       "rank": 4
     },
     {
-      "username": "room_tasodesu",
-      "fullname": "うさこ♡ 便利・健康・おしゃれ♡",
-      "posts": 1,
+      "username": "niwatreena",
+      "fullname": "にわとりーな@皆様に感謝",
+      "posts": 3,
       "total_likes": 381,
       "rank": 4
     },
@@ -26752,7 +26733,7 @@
     },
     {
       "username": "room_chaco355",
-      "fullname": "chaco355🐶正月準備",
+      "fullname": "chaco355🐶正月準備・開封の儀",
       "posts": 1,
       "total_likes": 50,
       "rank": 4
@@ -27188,6 +27169,11 @@
       "day": "2025-11-17",
       "n": 1,
       "likes": 25
+    },
+    {
+      "day": "2025-11-20",
+      "n": 1,
+      "likes": 15
     },
     {
       "day": "2025-11-22",
@@ -27881,7 +27867,7 @@
     },
     {
       "day": "2026-06-14",
-      "n": 3,
+      "n": 4,
       "likes": 2
     },
     {
@@ -28041,7 +28027,7 @@
     },
     {
       "day": "2026-07-21",
-      "n": 19,
+      "n": 18,
       "likes": 153
     },
     {
@@ -28356,8 +28342,8 @@
     },
     {
       "day": "2026-10-05",
-      "n": 12,
-      "likes": 57
+      "n": 10,
+      "likes": 56
     },
     {
       "day": "2026-10-06",
@@ -28704,7 +28690,7 @@
     },
     {
       "item_id": "P003",
-      "total": 131,
+      "total": 130,
       "recent": 0,
       "prior": 0,
       "recent_likes": 0,
@@ -28764,7 +28750,7 @@
     },
     {
       "l": 2711,
-      "r": 10,
+      "r": 9,
       "i": "ビアス"
     },
     {
@@ -28783,8 +28769,8 @@
       "i": "レチノソームショット"
     },
     {
-      "l": 4272,
-      "r": 12,
+      "l": 4286,
+      "r": 11,
       "i": "ハーブラピール"
     },
     {
