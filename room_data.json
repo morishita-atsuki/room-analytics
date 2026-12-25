@@ -2,15 +2,15 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-25 13:03 JST",
+    "generated_at": "2026-12-26 00:22 JST",
     "snapshots": 1
   },
   "summary": {
     "posts": 1367,
-    "users": 1079,
+    "users": 1080,
     "items": 9,
-    "likes": 20689,
-    "comments": 347,
+    "likes": 20465,
+    "comments": 339,
     "recollects": 89
   },
   "posts": [
@@ -279,25 +279,6 @@
       "detail_views": 0,
       "influence_points": 0,
       "item_short": "ビアス"
-    },
-    {
-      "post_id": "1700371934085185",
-      "created_at": "2026-03-22 19:53:14",
-      "username": "room_8ded1f8dd5",
-      "fullname": "nagi",
-      "user_rank": 3,
-      "item_id": "P007",
-      "item_name": "ハーブラピール",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
-      "post_url": "https://room.rakuten.co.jp/room_8ded1f8dd5/1700371934085185",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 229,
-      "comments": 8,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーブラピール"
     },
     {
       "post_id": "1700372117799199",
@@ -9619,6 +9600,25 @@
       "item_name": "ハーブラピール",
       "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
       "post_url": "https://room.rakuten.co.jp/room_ce8e28f6fd/1700371536959990",
+      "price": 4980,
+      "from_service": "room",
+      "likes": 5,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーブラピール"
+    },
+    {
+      "post_id": "1700369904503224",
+      "created_at": "2026-03-06 18:10:31",
+      "username": "room_5fd26c075d",
+      "fullname": "くーちゃんkuuu_chan.jaken",
+      "user_rank": 5,
+      "item_id": "P007",
+      "item_name": "ハーブラピール",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
+      "post_url": "https://room.rakuten.co.jp/room_5fd26c075d/1700369904503224",
       "price": 4980,
       "from_service": "room",
       "likes": 5,
@@ -26072,13 +26072,13 @@
       "item_name": "ハーブラピール",
       "item_short": "ハーブラピール",
       "posts": 198,
-      "likes": 4284,
-      "comments": 83,
+      "likes": 4060,
+      "comments": 75,
       "recollects": 11,
       "latest": "2026-11-17 22:04:11",
-      "likes_per_post": 21.6,
+      "likes_per_post": 20.5,
       "recollect_rate": 0.06,
-      "influence": 4317
+      "influence": 4093
     },
     {
       "item_id": "P008",
@@ -26111,8 +26111,8 @@
     {
       "username": "room_8ded1f8dd5",
       "fullname": "nagi",
-      "posts": 5,
-      "total_likes": 1117,
+      "posts": 4,
+      "total_likes": 888,
       "rank": 3
     },
     {
@@ -27467,8 +27467,8 @@
     },
     {
       "day": "2026-03-06",
-      "n": 5,
-      "likes": 70
+      "n": 6,
+      "likes": 75
     },
     {
       "day": "2026-03-07",
@@ -27527,8 +27527,8 @@
     },
     {
       "day": "2026-03-22",
-      "n": 18,
-      "likes": 401
+      "n": 17,
+      "likes": 172
     },
     {
       "day": "2026-03-23",
@@ -28609,15 +28609,6 @@
       "delta": 10
     },
     {
-      "username": "room_8ded1f8dd5",
-      "post_url": "https://room.rakuten.co.jp/room_8ded1f8dd5/1700371934085185",
-      "item_name": "ハーブラピール",
-      "item_short": "ハーブラピール",
-      "first_likes": 219,
-      "last_likes": 229,
-      "delta": 10
-    },
-    {
       "username": "room_48e0c455fb",
       "post_url": "https://room.rakuten.co.jp/room_48e0c455fb/1700372117799199",
       "item_name": "MYC ホワイトプラス",
@@ -28660,6 +28651,15 @@
       "item_short": "リノクル",
       "first_likes": 174,
       "last_likes": 184,
+      "delta": 10
+    },
+    {
+      "username": "ka_hrd",
+      "post_url": "https://room.rakuten.co.jp/ka_hrd/1700369977309553",
+      "item_name": "ハーバニエンス ハーブガーデンセット",
+      "item_short": "ハーバニエンス",
+      "first_likes": 163,
+      "last_likes": 173,
       "delta": 10
     }
   ],
@@ -28769,7 +28769,7 @@
       "i": "レチノソームショット"
     },
     {
-      "l": 4284,
+      "l": 4060,
       "r": 11,
       "i": "ハーブラピール"
     },
