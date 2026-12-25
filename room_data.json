@@ -2,14 +2,14 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-25 05:57 JST",
+    "generated_at": "2026-12-25 13:03 JST",
     "snapshots": 1
   },
   "summary": {
     "posts": 1367,
     "users": 1079,
     "items": 9,
-    "likes": 20690,
+    "likes": 20689,
     "comments": 347,
     "recollects": 89
   },
@@ -235,7 +235,7 @@
       "post_url": "https://room.rakuten.co.jp/room_8ded1f8dd5/1700373554993340",
       "price": 3990,
       "from_service": "room",
-      "likes": 252,
+      "likes": 251,
       "comments": 5,
       "recollects": 0,
       "detail_views": 0,
@@ -2811,7 +2811,7 @@
       "post_id": "1700381048753429",
       "created_at": "2026-06-06 10:05:29",
       "username": "room_b3bfd2f15e",
-      "fullname": "すみ｜50代の健康と暮らし",
+      "fullname": "すみ｜50代の心地よい暮らし",
       "user_rank": 4,
       "item_id": "P003",
       "item_name": "ビアス",
@@ -26085,13 +26085,13 @@
       "item_name": "ビタスポットセラム",
       "item_short": "ビタスポットセラム",
       "posts": 111,
-      "likes": 1284,
+      "likes": 1283,
       "comments": 15,
       "recollects": 3,
       "latest": "2026-10-05 23:24:44",
       "likes_per_post": 11.6,
       "recollect_rate": 0.03,
-      "influence": 1293
+      "influence": 1292
     },
     {
       "item_id": "P009",
@@ -26112,7 +26112,7 @@
       "username": "room_8ded1f8dd5",
       "fullname": "nagi",
       "posts": 5,
-      "total_likes": 1118,
+      "total_likes": 1117,
       "rank": 3
     },
     {
@@ -26781,18 +26781,18 @@
       "rank": 3
     },
     {
-      "username": "room_93696398bd",
-      "fullname": "Kozu♡いつも感謝☺️🌷",
-      "posts": 2,
-      "total_likes": 44,
-      "rank": 4
-    },
-    {
       "username": "misaroom_0264595a8d",
       "fullname": "みさ",
       "posts": 1,
       "total_likes": 44,
       "rank": 3
+    },
+    {
+      "username": "room_93696398bd",
+      "fullname": "Kozu♡いつも感謝☺️🌷",
+      "posts": 2,
+      "total_likes": 44,
+      "rank": 4
     },
     {
       "username": "room_emerald_m",
@@ -27578,7 +27578,7 @@
     {
       "day": "2026-04-05",
       "n": 7,
-      "likes": 408
+      "likes": 407
     },
     {
       "day": "2026-04-06",
@@ -28586,8 +28586,8 @@
       "post_url": "https://room.rakuten.co.jp/room_8ded1f8dd5/1700373554993340",
       "item_name": "ビタスポットセラム",
       "item_short": "ビタスポットセラム",
-      "first_likes": 242,
-      "last_likes": 252,
+      "first_likes": 241,
+      "last_likes": 251,
       "delta": 10
     },
     {
@@ -28774,7 +28774,7 @@
       "i": "ハーブラピール"
     },
     {
-      "l": 1284,
+      "l": 1283,
       "r": 3,
       "i": "ビタスポットセラム"
     },
