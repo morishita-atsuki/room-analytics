@@ -2,16 +2,16 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-26 00:22 JST",
+    "generated_at": "2026-12-26 06:01 JST",
     "snapshots": 1
   },
   "summary": {
-    "posts": 1367,
-    "users": 1080,
+    "posts": 1366,
+    "users": 1079,
     "items": 9,
     "likes": 20465,
     "comments": 339,
-    "recollects": 89
+    "recollects": 88
   },
   "posts": [
     {
@@ -2279,7 +2279,7 @@
       "post_id": "1700386900243103",
       "created_at": "2026-07-25 15:10:38",
       "username": "hello_kiyo07",
-      "fullname": "きよ🌹幸せ🙏24,25お休みします",
+      "fullname": "きよ🌹幸せ✨皆様のお心遣いに感謝💖",
       "user_rank": 4,
       "item_id": "P005",
       "item_name": "リノクル",
@@ -6057,25 +6057,6 @@
       "item_short": "グルタスキントナー"
     },
     {
-      "post_id": "1700374963788205",
-      "created_at": "2026-04-17 07:41:35",
-      "username": "room_29511c5fca",
-      "fullname": "43c",
-      "user_rank": 3,
-      "item_id": "P004",
-      "item_name": "グルタスキントナー",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/glutathione/",
-      "post_url": "https://room.rakuten.co.jp/room_29511c5fca/1700374963788205",
-      "price": 3300,
-      "from_service": "room",
-      "likes": 9,
-      "comments": 0,
-      "recollects": 1,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "グルタスキントナー"
-    },
-    {
       "post_id": "1700374955284223",
       "created_at": "2026-04-17 04:41:43",
       "username": "room_3kmama",
@@ -6089,6 +6070,25 @@
       "from_service": "room",
       "likes": 9,
       "comments": 2,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "グルタスキントナー"
+    },
+    {
+      "post_id": "1700374963788205",
+      "created_at": "2026-04-17 07:41:35",
+      "username": "room_29511c5fca",
+      "fullname": "43c",
+      "user_rank": 3,
+      "item_id": "P004",
+      "item_name": "グルタスキントナー",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/glutathione/",
+      "post_url": "https://room.rakuten.co.jp/room_29511c5fca/1700374963788205",
+      "price": 3300,
+      "from_service": "room",
+      "likes": 9,
+      "comments": 0,
       "recollects": 0,
       "detail_views": 0,
       "influence_points": 0,
@@ -19072,25 +19072,6 @@
       "item_short": "リノクル"
     },
     {
-      "post_id": "1700395705857879",
-      "created_at": "2026-10-05 07:48:13",
-      "username": "room_509fcb9e63",
-      "fullname": "まめり",
-      "user_rank": 3,
-      "item_id": "P005",
-      "item_name": "リノクル",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-linokle/",
-      "post_url": "https://room.rakuten.co.jp/room_509fcb9e63/1700395705857879",
-      "price": 5980,
-      "from_service": "room",
-      "likes": 1,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "リノクル"
-    },
-    {
       "post_id": "1700394308458364",
       "created_at": "2026-09-24 09:57:37",
       "username": "room_ce90f20c50",
@@ -19784,6 +19765,25 @@
       "item_name": "リノクル",
       "item_url": "https://item.rakuten.co.jp/aokinomori/s-linokle/",
       "post_url": "https://room.rakuten.co.jp/room_4cdaf2840b/1700344834775352",
+      "price": 5980,
+      "from_service": "room",
+      "likes": 1,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "リノクル"
+    },
+    {
+      "post_id": "1700344834735353",
+      "created_at": "2025-10-15 17:26:38",
+      "username": "room_d5a57f0c6c",
+      "fullname": "信彦",
+      "user_rank": 1,
+      "item_id": "P005",
+      "item_name": "リノクル",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/s-linokle/",
+      "post_url": "https://room.rakuten.co.jp/room_d5a57f0c6c/1700344834735353",
       "price": 5980,
       "from_service": "room",
       "likes": 1,
@@ -23309,25 +23309,6 @@
       "item_short": "グルタスキントナー"
     },
     {
-      "post_id": "1700374963887347",
-      "created_at": "2026-04-17 07:43:05",
-      "username": "room_d4e9cdd92a",
-      "fullname": "里子",
-      "user_rank": 1,
-      "item_id": "P004",
-      "item_name": "グルタスキントナー",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/glutathione/",
-      "post_url": "https://room.rakuten.co.jp/room_d4e9cdd92a/1700374963887347",
-      "price": 3300,
-      "from_service": "room",
-      "likes": 0,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "グルタスキントナー"
-    },
-    {
       "post_id": "1700372622597751",
       "created_at": "2026-03-28 17:19:01",
       "username": "room_53697bfe5f",
@@ -26032,14 +26013,14 @@
       "item_id": "P004",
       "item_name": "グルタスキントナー",
       "item_short": "グルタスキントナー",
-      "posts": 77,
+      "posts": 76,
       "likes": 1356,
       "comments": 54,
-      "recollects": 5,
+      "recollects": 4,
       "latest": "2026-10-22 15:23:21",
-      "likes_per_post": 17.6,
-      "recollect_rate": 0.06,
-      "influence": 1371
+      "likes_per_post": 17.8,
+      "recollect_rate": 0.05,
+      "influence": 1368
     },
     {
       "item_id": "P005",
@@ -27062,8 +27043,8 @@
     },
     {
       "day": "2025-10-15",
-      "n": 4,
-      "likes": 10
+      "n": 5,
+      "likes": 11
     },
     {
       "day": "2025-10-18",
@@ -27632,7 +27613,7 @@
     },
     {
       "day": "2026-04-17",
-      "n": 5,
+      "n": 4,
       "likes": 25
     },
     {
@@ -28342,8 +28323,8 @@
     },
     {
       "day": "2026-10-05",
-      "n": 10,
-      "likes": 56
+      "n": 9,
+      "likes": 55
     },
     {
       "day": "2026-10-06",
@@ -28698,7 +28679,7 @@
     },
     {
       "item_id": "P004",
-      "total": 77,
+      "total": 76,
       "recent": 0,
       "prior": 0,
       "recent_likes": 0,
@@ -28755,7 +28736,7 @@
     },
     {
       "l": 1356,
-      "r": 5,
+      "r": 4,
       "i": "グルタスキントナー"
     },
     {
