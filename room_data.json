@@ -2,14 +2,14 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-26 23:36 JST",
+    "generated_at": "2026-12-27 04:50 JST",
     "snapshots": 1
   },
   "summary": {
     "posts": 1364,
     "users": 1081,
     "items": 9,
-    "likes": 20469,
+    "likes": 20468,
     "comments": 339,
     "recollects": 88
   },
@@ -102,7 +102,7 @@
       "post_url": "https://room.rakuten.co.jp/room_8ded1f8dd5/1700383697351124",
       "price": 2980,
       "from_service": "room",
-      "likes": 391,
+      "likes": 390,
       "comments": 10,
       "recollects": 0,
       "detail_views": 0,
@@ -25963,13 +25963,13 @@
       "item_name": "ビアス",
       "item_short": "ビアス",
       "posts": 130,
-      "likes": 2709,
+      "likes": 2708,
       "comments": 52,
       "recollects": 9,
       "latest": "2026-11-04 20:40:44",
       "likes_per_post": 20.8,
       "recollect_rate": 0.07,
-      "influence": 2736
+      "influence": 2735
     },
     {
       "item_id": "P004",
@@ -26055,7 +26055,7 @@
       "username": "room_8ded1f8dd5",
       "fullname": "nagi",
       "posts": 4,
-      "total_likes": 888,
+      "total_likes": 887,
       "rank": 3
     },
     {
@@ -27876,7 +27876,7 @@
     {
       "day": "2026-06-27",
       "n": 3,
-      "likes": 399
+      "likes": 398
     },
     {
       "day": "2026-06-28",
@@ -28466,8 +28466,8 @@
       "post_url": "https://room.rakuten.co.jp/room_8ded1f8dd5/1700383697351124",
       "item_name": "ビアス",
       "item_short": "ビアス",
-      "first_likes": 381,
-      "last_likes": 391,
+      "first_likes": 380,
+      "last_likes": 390,
       "delta": 10
     },
     {
@@ -28692,7 +28692,7 @@
       "i": "ホワイトプラス"
     },
     {
-      "l": 2709,
+      "l": 2708,
       "r": 9,
       "i": "ビアス"
     },
