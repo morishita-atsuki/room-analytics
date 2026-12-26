@@ -2,14 +2,14 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-26 06:01 JST",
+    "generated_at": "2026-12-26 13:01 JST",
     "snapshots": 1
   },
   "summary": {
     "posts": 1366,
-    "users": 1079,
+    "users": 1080,
     "items": 9,
-    "likes": 20465,
+    "likes": 20475,
     "comments": 339,
     "recollects": 88
   },
@@ -56,7 +56,7 @@
       "post_id": "1700382785286136",
       "created_at": "2026-06-20 07:02:38",
       "username": "room_ce6e8ec13d",
-      "fullname": "kimidori55🌱ボチボチ",
+      "fullname": "kimidori55🌱25日感謝✨😭",
       "user_rank": 4,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
@@ -2279,7 +2279,7 @@
       "post_id": "1700386900243103",
       "created_at": "2026-07-25 15:10:38",
       "username": "hello_kiyo07",
-      "fullname": "きよ🌹幸せ✨皆様のお心遣いに感謝💖",
+      "fullname": "きよ🌹幸せ🐏皆様のお心遣いに感謝🎍",
       "user_rank": 4,
       "item_id": "P005",
       "item_name": "リノクル",
@@ -4375,6 +4375,25 @@
       "item_name": "ハーブラピール",
       "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
       "post_url": "https://room.rakuten.co.jp/room_c2a48434ff/1700384102188375",
+      "price": 3480,
+      "from_service": "room",
+      "likes": 14,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーブラピール"
+    },
+    {
+      "post_id": "1700355827112441",
+      "created_at": "2025-12-01 10:27:18",
+      "username": "room_1d452bfc8c",
+      "fullname": "れい@美容とお得に特化",
+      "user_rank": 4,
+      "item_id": "P007",
+      "item_name": "ハーブラピール",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
+      "post_url": "https://room.rakuten.co.jp/room_1d452bfc8c/1700355827112441",
       "price": 3480,
       "from_service": "room",
       "likes": 14,
@@ -11358,25 +11377,6 @@
       "item_short": "ハーブラピール"
     },
     {
-      "post_id": "1700386620637523",
-      "created_at": "2026-07-22 23:37:21",
-      "username": "geinouzingoods",
-      "fullname": "iri@1児ママ👶",
-      "user_rank": 1,
-      "item_id": "P007",
-      "item_name": "ハーブラピール",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/hlpeel/",
-      "post_url": "https://room.rakuten.co.jp/geinouzingoods/1700386620637523",
-      "price": 4980,
-      "from_service": "room",
-      "likes": 4,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーブラピール"
-    },
-    {
       "post_id": "1700383262321981",
       "created_at": "2026-06-23 22:33:52",
       "username": "room_ysg145_s15",
@@ -16564,25 +16564,6 @@
       "item_short": "ジェルバームクレンジング"
     },
     {
-      "post_id": "1700353963096395",
-      "created_at": "2025-11-23 11:32:10",
-      "username": "room_f5b9adc3d2",
-      "fullname": "あすか",
-      "user_rank": 1,
-      "item_id": "P001",
-      "item_name": "ハーバニエンス ハーブガーデンセット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/room_f5b9adc3d2/1700353963096395",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 1,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーバニエンス"
-    },
-    {
       "post_id": "1700353962945413",
       "created_at": "2025-11-23 11:31:35",
       "username": "room_33cb9cc22f",
@@ -16597,6 +16578,25 @@
       "likes": 1,
       "comments": 0,
       "recollects": 1,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーバニエンス"
+    },
+    {
+      "post_id": "1700353963096395",
+      "created_at": "2025-11-23 11:32:10",
+      "username": "room_f5b9adc3d2",
+      "fullname": "あすか",
+      "user_rank": 1,
+      "item_id": "P001",
+      "item_name": "ハーバニエンス ハーブガーデンセット",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
+      "post_url": "https://room.rakuten.co.jp/room_f5b9adc3d2/1700353963096395",
+      "price": 3480,
+      "from_service": "room",
+      "likes": 1,
+      "comments": 0,
+      "recollects": 0,
       "detail_views": 0,
       "influence_points": 0,
       "item_short": "ハーバニエンス"
@@ -19756,15 +19756,15 @@
       "item_short": "リノクル"
     },
     {
-      "post_id": "1700344834775352",
-      "created_at": "2025-10-15 17:26:46",
-      "username": "room_4cdaf2840b",
-      "fullname": "jyunnya",
+      "post_id": "1700344834735353",
+      "created_at": "2025-10-15 17:26:38",
+      "username": "room_d5a57f0c6c",
+      "fullname": "信彦",
       "user_rank": 1,
       "item_id": "P005",
       "item_name": "リノクル",
       "item_url": "https://item.rakuten.co.jp/aokinomori/s-linokle/",
-      "post_url": "https://room.rakuten.co.jp/room_4cdaf2840b/1700344834775352",
+      "post_url": "https://room.rakuten.co.jp/room_d5a57f0c6c/1700344834735353",
       "price": 5980,
       "from_service": "room",
       "likes": 1,
@@ -19775,15 +19775,15 @@
       "item_short": "リノクル"
     },
     {
-      "post_id": "1700344834735353",
-      "created_at": "2025-10-15 17:26:38",
-      "username": "room_d5a57f0c6c",
-      "fullname": "信彦",
+      "post_id": "1700344834775352",
+      "created_at": "2025-10-15 17:26:46",
+      "username": "room_4cdaf2840b",
+      "fullname": "jyunnya",
       "user_rank": 1,
       "item_id": "P005",
       "item_name": "リノクル",
       "item_url": "https://item.rakuten.co.jp/aokinomori/s-linokle/",
-      "post_url": "https://room.rakuten.co.jp/room_d5a57f0c6c/1700344834735353",
+      "post_url": "https://room.rakuten.co.jp/room_4cdaf2840b/1700344834775352",
       "price": 5980,
       "from_service": "room",
       "likes": 1,
@@ -26053,13 +26053,13 @@
       "item_name": "ハーブラピール",
       "item_short": "ハーブラピール",
       "posts": 198,
-      "likes": 4060,
+      "likes": 4070,
       "comments": 75,
       "recollects": 11,
       "latest": "2026-11-17 22:04:11",
-      "likes_per_post": 20.5,
+      "likes_per_post": 20.6,
       "recollect_rate": 0.06,
-      "influence": 4093
+      "influence": 4103
     },
     {
       "item_id": "P008",
@@ -26112,7 +26112,7 @@
     },
     {
       "username": "room_ce6e8ec13d",
-      "fullname": "kimidori55🌱ボチボチ",
+      "fullname": "kimidori55🌱25日感謝✨😭",
       "posts": 1,
       "total_likes": 418,
       "rank": 4
@@ -26762,18 +26762,18 @@
       "rank": 3
     },
     {
-      "username": "misaroom_0264595a8d",
-      "fullname": "みさ",
-      "posts": 1,
-      "total_likes": 44,
-      "rank": 3
-    },
-    {
       "username": "room_93696398bd",
       "fullname": "Kozu♡いつも感謝☺️🌷",
       "posts": 2,
       "total_likes": 44,
       "rank": 4
+    },
+    {
+      "username": "misaroom_0264595a8d",
+      "fullname": "みさ",
+      "posts": 1,
+      "total_likes": 44,
+      "rank": 3
     },
     {
       "username": "room_emerald_m",
@@ -27193,8 +27193,8 @@
     },
     {
       "day": "2025-12-01",
-      "n": 2,
-      "likes": 91
+      "n": 3,
+      "likes": 105
     },
     {
       "day": "2025-12-03",
@@ -28013,8 +28013,8 @@
     },
     {
       "day": "2026-07-22",
-      "n": 16,
-      "likes": 492
+      "n": 15,
+      "likes": 488
     },
     {
       "day": "2026-07-23",
@@ -28750,7 +28750,7 @@
       "i": "レチノソームショット"
     },
     {
-      "l": 4060,
+      "l": 4070,
       "r": 11,
       "i": "ハーブラピール"
     },
