@@ -2,14 +2,14 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-27 04:50 JST",
+    "generated_at": "2026-12-27 12:43 JST",
     "snapshots": 1
   },
   "summary": {
     "posts": 1364,
     "users": 1081,
     "items": 9,
-    "likes": 20468,
+    "likes": 20467,
     "comments": 339,
     "recollects": 88
   },
@@ -56,7 +56,7 @@
       "post_id": "1700382785286136",
       "created_at": "2026-06-20 07:02:38",
       "username": "room_ce6e8ec13d",
-      "fullname": "kimidori55🌱25日感謝✨😭",
+      "fullname": "kimidori55🌱ボチボチ",
       "user_rank": 4,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
@@ -1918,7 +1918,7 @@
       "post_id": "1700393922165360",
       "created_at": "2026-09-21 11:35:59",
       "username": "room_98c1dce39f",
-      "fullname": "nana𓇬🏃スパセ買い物中🛒𓂃",
+      "fullname": "nana𓇬2026ありがとう🛒𓂃",
       "user_rank": 4,
       "item_id": "P002",
       "item_name": "MYC ホワイトプラス",
@@ -15386,25 +15386,6 @@
       "item_short": "リノクル"
     },
     {
-      "post_id": "1700395735987171",
-      "created_at": "2026-10-05 12:17:42",
-      "username": "k_mente_lab",
-      "fullname": "けい|自分メンテ研究所",
-      "user_rank": 3,
-      "item_id": "P006",
-      "item_name": "レチノソームショット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/retinol/",
-      "post_url": "https://room.rakuten.co.jp/k_mente_lab/1700395735987171",
-      "price": 3960,
-      "from_service": "room",
-      "likes": 2,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "レチノソームショット"
-    },
-    {
       "post_id": "1700394182487130",
       "created_at": "2026-09-23 11:10:43",
       "username": "room_a60008b2bc",
@@ -15456,25 +15437,6 @@
       "from_service": "room",
       "likes": 2,
       "comments": 1,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "レチノソームショット"
-    },
-    {
-      "post_id": "1700385150704431",
-      "created_at": "2026-07-09 22:43:21",
-      "username": "nonandann1122",
-      "fullname": "aki@1児👧ママ",
-      "user_rank": 1,
-      "item_id": "P006",
-      "item_name": "レチノソームショット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/retinol/",
-      "post_url": "https://room.rakuten.co.jp/nonandann1122/1700385150704431",
-      "price": 3960,
-      "from_service": "room",
-      "likes": 2,
-      "comments": 0,
       "recollects": 0,
       "detail_views": 0,
       "influence_points": 0,
@@ -20440,6 +20402,63 @@
       "item_short": "レチノソームショット"
     },
     {
+      "post_id": "1700339418178181",
+      "created_at": "2025-09-23 15:11:08",
+      "username": "room_441cd6ebbf",
+      "fullname": "tomo-obasan",
+      "user_rank": 4,
+      "item_id": "P006",
+      "item_name": "レチノソームショット",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/retinol/",
+      "post_url": "https://room.rakuten.co.jp/room_441cd6ebbf/1700339418178181",
+      "price": 3960,
+      "from_service": "room",
+      "likes": 1,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "レチノソームショット"
+    },
+    {
+      "post_id": "1700339405212352",
+      "created_at": "2025-09-23 13:57:23",
+      "username": "room_maru2655",
+      "fullname": "Marm",
+      "user_rank": 1,
+      "item_id": "P006",
+      "item_name": "レチノソームショット",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/retinol/",
+      "post_url": "https://room.rakuten.co.jp/room_maru2655/1700339405212352",
+      "price": 3960,
+      "from_service": "room",
+      "likes": 1,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "レチノソームショット"
+    },
+    {
+      "post_id": "1700336949157192",
+      "created_at": "2025-09-13 16:34:58",
+      "username": "room_miiina39",
+      "fullname": "みな🌈ご購入ありがとうございます🌈",
+      "user_rank": 1,
+      "item_id": "P006",
+      "item_name": "レチノソームショット",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/retinol/",
+      "post_url": "https://room.rakuten.co.jp/room_miiina39/1700336949157192",
+      "price": 3960,
+      "from_service": "room",
+      "likes": 1,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "レチノソームショット"
+    },
+    {
       "post_id": "1700401592732362",
       "created_at": "2026-11-17 22:04:11",
       "username": "room_macmama",
@@ -23313,7 +23332,7 @@
       "created_at": "2026-02-15 23:29:10",
       "username": "room_3868bcffc3",
       "fullname": "りんちゃん｜𝐑𝐎𝐎𝐌",
-      "user_rank": 1,
+      "user_rank": 2,
       "item_id": "P004",
       "item_name": "グルタスキントナー",
       "item_url": "https://item.rakuten.co.jp/aokinomori/glutathione/",
@@ -23351,7 +23370,7 @@
       "created_at": "2026-10-09 01:19:18",
       "username": "room_e0158e150d",
       "fullname": "take",
-      "user_rank": 1,
+      "user_rank": 2,
       "item_id": "P005",
       "item_name": "リノクル",
       "item_url": "https://item.rakuten.co.jp/aokinomori/s-linokle/",
@@ -24116,25 +24135,6 @@
       "item_name": "レチノソームショット",
       "item_url": "https://item.rakuten.co.jp/aokinomori/retinol/",
       "post_url": "https://room.rakuten.co.jp/room_516a98ba80/1700391659505200",
-      "price": 3960,
-      "from_service": "room",
-      "likes": 0,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "レチノソームショット"
-    },
-    {
-      "post_id": "1700385154038150",
-      "created_at": "2026-07-09 23:12:00",
-      "username": "geinouzingoods",
-      "fullname": "iri@1児ママ👶",
-      "user_rank": 1,
-      "item_id": "P006",
-      "item_name": "レチノソームショット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/retinol/",
-      "post_url": "https://room.rakuten.co.jp/geinouzingoods/1700385154038150",
       "price": 3960,
       "from_service": "room",
       "likes": 0,
@@ -26002,13 +26002,13 @@
       "item_name": "レチノソームショット",
       "item_short": "レチノソームショット",
       "posts": 199,
-      "likes": 2370,
+      "likes": 2369,
       "comments": 43,
       "recollects": 23,
       "latest": "2026-10-22 11:11:12",
       "likes_per_post": 11.9,
       "recollect_rate": 0.12,
-      "influence": 2439
+      "influence": 2438
     },
     {
       "item_id": "P007",
@@ -26074,7 +26074,7 @@
     },
     {
       "username": "room_ce6e8ec13d",
-      "fullname": "kimidori55🌱25日感謝✨😭",
+      "fullname": "kimidori55🌱ボチボチ",
       "posts": 1,
       "total_likes": 418,
       "rank": 4
@@ -26697,7 +26697,7 @@
     },
     {
       "username": "room_98c1dce39f",
-      "fullname": "nana𓇬🏃スパセ買い物中🛒𓂃",
+      "fullname": "nana𓇬2026ありがとう🛒𓂃",
       "posts": 1,
       "total_likes": 48,
       "rank": 4
@@ -26904,6 +26904,11 @@
       "likes": 11
     },
     {
+      "day": "2025-09-13",
+      "n": 1,
+      "likes": 1
+    },
+    {
       "day": "2025-09-14",
       "n": 1,
       "likes": 11
@@ -26920,8 +26925,8 @@
     },
     {
       "day": "2025-09-23",
-      "n": 3,
-      "likes": 43
+      "n": 5,
+      "likes": 45
     },
     {
       "day": "2025-09-24",
@@ -27915,8 +27920,8 @@
     },
     {
       "day": "2026-07-09",
-      "n": 12,
-      "likes": 201
+      "n": 10,
+      "likes": 199
     },
     {
       "day": "2026-07-10",
@@ -28285,8 +28290,8 @@
     },
     {
       "day": "2026-10-05",
-      "n": 8,
-      "likes": 52
+      "n": 7,
+      "likes": 50
     },
     {
       "day": "2026-10-06",
@@ -28707,7 +28712,7 @@
       "i": "リノクル"
     },
     {
-      "l": 2370,
+      "l": 2369,
       "r": 23,
       "i": "レチノソームショット"
     },
