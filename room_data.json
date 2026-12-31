@@ -2,16 +2,16 @@
   "meta": {
     "shop_name": "aokinomori楽天市場店",
     "shop_code": "aokinomori",
-    "generated_at": "2026-12-31 13:36 JST",
+    "generated_at": "2027-01-01 00:54 JST",
     "snapshots": 1
   },
   "summary": {
-    "posts": 1362,
-    "users": 1082,
+    "posts": 1361,
+    "users": 1081,
     "items": 9,
-    "likes": 20485,
+    "likes": 20484,
     "comments": 339,
-    "recollects": 88
+    "recollects": 87
   },
   "posts": [
     {
@@ -417,7 +417,7 @@
       "post_id": "1700374932704363",
       "created_at": "2026-04-16 22:07:13",
       "username": "room_2022mitsui",
-      "fullname": "みぃ💄そっくりなROOMに困惑中🥺",
+      "fullname": "みぃ💄5日までお休み😊よいお年を✨",
       "user_rank": 4,
       "item_id": "P004",
       "item_name": "グルタスキントナー",
@@ -900,7 +900,7 @@
       "post_url": "https://room.rakuten.co.jp/room_ad0cd4e608/1700366915254287",
       "price": 3480,
       "from_service": "room",
-      "likes": 113,
+      "likes": 112,
       "comments": 2,
       "recollects": 0,
       "detail_views": 0,
@@ -1861,7 +1861,7 @@
       "post_id": "1700353885885134",
       "created_at": "2025-11-23 01:16:51",
       "username": "room_chaco355",
-      "fullname": "chaco355🐶正月準備ふるさと納税",
+      "fullname": "chaco355🐶今年もよろしくです",
       "user_rank": 4,
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
@@ -2279,7 +2279,7 @@
       "post_id": "1700386900243103",
       "created_at": "2026-07-25 15:10:38",
       "username": "hello_kiyo07",
-      "fullname": "きよ🌹幸せ🙏今年も有難う御座いました",
+      "fullname": "きよ🌹幸せ🐏明けましておめでとう🎍",
       "user_rank": 4,
       "item_id": "P005",
       "item_name": "リノクル",
@@ -2925,7 +2925,7 @@
       "post_id": "1700239502085448",
       "created_at": "2024-03-02 20:56:43",
       "username": "room_aabf9c0ce4",
-      "fullname": "ひなた☆12/26ご購入感謝です❤️",
+      "fullname": "ひなた☆12/30ご購入感謝です❤️",
       "user_rank": 4,
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
@@ -5414,7 +5414,7 @@
       "post_id": "1700374932653303",
       "created_at": "2026-04-16 22:06:56",
       "username": "room_2022mitsui",
-      "fullname": "みぃ💄そっくりなROOMに困惑中🥺",
+      "fullname": "みぃ💄5日までお休み😊よいお年を✨",
       "user_rank": 4,
       "item_id": "P007",
       "item_name": "ハーブラピール",
@@ -9952,25 +9952,6 @@
       "item_short": "ハーバニエンス"
     },
     {
-      "post_id": "1700381627800426",
-      "created_at": "2026-06-10 11:10:13",
-      "username": "room_2c7fdf622f",
-      "fullname": "Phoenix520",
-      "user_rank": 1,
-      "item_id": "P001",
-      "item_name": "ハーバニエンス ハーブガーデンセット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/room_2c7fdf622f/1700381627800426",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 4,
-      "comments": 0,
-      "recollects": 1,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーバニエンス"
-    },
-    {
       "post_id": "1700368855578142",
       "created_at": "2026-02-27 07:20:10",
       "username": "room_ce8e28f6fd",
@@ -10056,6 +10037,25 @@
       "item_name": "ハーバニエンス ハーブガーデンセット",
       "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
       "post_url": "https://room.rakuten.co.jp/room_1000942/1700388681643161",
+      "price": 3480,
+      "from_service": "room",
+      "likes": 4,
+      "comments": 0,
+      "recollects": 0,
+      "detail_views": 0,
+      "influence_points": 0,
+      "item_short": "ハーバニエンス"
+    },
+    {
+      "post_id": "1700381627800426",
+      "created_at": "2026-06-10 11:10:13",
+      "username": "room_2c7fdf622f",
+      "fullname": "Phoenix520",
+      "user_rank": 1,
+      "item_id": "P001",
+      "item_name": "ハーバニエンス ハーブガーデンセット",
+      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
+      "post_url": "https://room.rakuten.co.jp/room_2c7fdf622f/1700381627800426",
       "price": 3480,
       "from_service": "room",
       "likes": 4,
@@ -21808,25 +21808,6 @@
       "item_short": "ハーバニエンス"
     },
     {
-      "post_id": "1700381628108251",
-      "created_at": "2026-06-10 11:12:44",
-      "username": "room_309437d72c",
-      "fullname": "にしき",
-      "user_rank": 1,
-      "item_id": "P001",
-      "item_name": "ハーバニエンス ハーブガーデンセット",
-      "item_url": "https://item.rakuten.co.jp/aokinomori/s-herbgarden_set/",
-      "post_url": "https://room.rakuten.co.jp/room_309437d72c/1700381628108251",
-      "price": 3480,
-      "from_service": "room",
-      "likes": 0,
-      "comments": 0,
-      "recollects": 0,
-      "detail_views": 0,
-      "influence_points": 0,
-      "item_short": "ハーバニエンス"
-    },
-    {
       "post_id": "1700381519885205",
       "created_at": "2026-06-09 17:14:26",
       "username": "room_0c6cf50628",
@@ -25898,14 +25879,14 @@
       "item_id": "P001",
       "item_name": "ハーバニエンス ハーブガーデンセット",
       "item_short": "ハーバニエンス",
-      "posts": 191,
+      "posts": 190,
       "likes": 2152,
       "comments": 23,
-      "recollects": 8,
+      "recollects": 7,
       "latest": "2026-11-18 21:20:03",
       "likes_per_post": 11.3,
       "recollect_rate": 0.04,
-      "influence": 2176
+      "influence": 2173
     },
     {
       "item_id": "P002",
@@ -25977,13 +25958,13 @@
       "item_name": "ハーブラピール",
       "item_short": "ハーブラピール",
       "posts": 198,
-      "likes": 4094,
+      "likes": 4093,
       "comments": 75,
       "recollects": 11,
       "latest": "2026-11-17 22:04:11",
       "likes_per_post": 20.7,
       "recollect_rate": 0.06,
-      "influence": 4127
+      "influence": 4126
     },
     {
       "item_id": "P008",
@@ -26162,7 +26143,7 @@
     },
     {
       "username": "room_2022mitsui",
-      "fullname": "みぃ💄そっくりなROOMに困惑中🥺",
+      "fullname": "みぃ💄5日までお休み😊よいお年を✨",
       "posts": 2,
       "total_likes": 177,
       "rank": 4
@@ -26353,7 +26334,7 @@
       "username": "room_ad0cd4e608",
       "fullname": "🌸ゆちなな🌸40代コスパ美容🌸",
       "posts": 1,
-      "total_likes": 113,
+      "total_likes": 112,
       "rank": 3
     },
     {
@@ -26638,7 +26619,7 @@
     },
     {
       "username": "room_chaco355",
-      "fullname": "chaco355🐶正月準備ふるさと納税",
+      "fullname": "chaco355🐶今年もよろしくです",
       "posts": 1,
       "total_likes": 50,
       "rank": 4
@@ -26686,18 +26667,18 @@
       "rank": 3
     },
     {
-      "username": "room_93696398bd",
-      "fullname": "Kozu♡いつも感謝☺️🌷",
-      "posts": 2,
-      "total_likes": 44,
-      "rank": 4
-    },
-    {
       "username": "misaroom_0264595a8d",
       "fullname": "みさ",
       "posts": 1,
       "total_likes": 44,
       "rank": 3
+    },
+    {
+      "username": "room_93696398bd",
+      "fullname": "Kozu♡いつも感謝☺️🌷",
+      "posts": 2,
+      "total_likes": 44,
+      "rank": 4
     },
     {
       "username": "room_emerald_m",
@@ -27293,7 +27274,7 @@
     {
       "day": "2026-02-11",
       "n": 1,
-      "likes": 113
+      "likes": 112
     },
     {
       "day": "2026-02-15",
@@ -27762,7 +27743,7 @@
     },
     {
       "day": "2026-06-10",
-      "n": 13,
+      "n": 12,
       "likes": 55
     },
     {
@@ -28621,7 +28602,7 @@
     },
     {
       "item_id": "P001",
-      "total": 191,
+      "total": 190,
       "recent": 0,
       "prior": 0,
       "recent_likes": 0,
@@ -28655,7 +28636,7 @@
   "scatter": [
     {
       "l": 2152,
-      "r": 8,
+      "r": 7,
       "i": "ハーバニエンス"
     },
     {
@@ -28684,7 +28665,7 @@
       "i": "レチノソームショット"
     },
     {
-      "l": 4094,
+      "l": 4093,
       "r": 11,
       "i": "ハーブラピール"
     },
